@@ -1,0 +1,2110 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Hadia Khan">
+<meta name="description" content="CAPSTONE DRAFT">
+
+<title>Capstone Draft</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="Capstone Writeup_files/libs/clipboard/clipboard.min.js"></script>
+<script src="Capstone Writeup_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="Capstone Writeup_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="Capstone Writeup_files/libs/quarto-html/popper.min.js"></script>
+<script src="Capstone Writeup_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="Capstone Writeup_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="Capstone Writeup_files/libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="Capstone Writeup_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="Capstone Writeup_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="Capstone Writeup_files/libs/bootstrap/bootstrap-75f4b01a39e07c4c3a2d651f26790594.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="_extensions/wjschne/apaquarto/apa.css">
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article toc-left">
+<div id="quarto-sidebar-toc-left" class="sidebar toc-left">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#firstheader" id="toc-firstheader" class="nav-link active" data-scroll-target="#firstheader">Capstone Draft</a>
+  <ul class="collapse">
+  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction"><strong>Introduction</strong></a></li>
+  <li><a href="#the-effectiveness-of-international-carbon-markets-in-reducing-carbon-emissions-and-impacts-on-electricity-prices" id="toc-the-effectiveness-of-international-carbon-markets-in-reducing-carbon-emissions-and-impacts-on-electricity-prices" class="nav-link" data-scroll-target="#the-effectiveness-of-international-carbon-markets-in-reducing-carbon-emissions-and-impacts-on-electricity-prices"><strong>The Effectiveness of International Carbon Markets in Reducing Carbon Emissions and Impacts on Electricity Prices</strong></a>
+  <ul class="collapse">
+  <li><a href="#the-durability-of-carbon-markets-in-the-u.s." id="toc-the-durability-of-carbon-markets-in-the-u.s." class="nav-link" data-scroll-target="#the-durability-of-carbon-markets-in-the-u.s."><em>The Durability of Carbon Markets in the U.S.</em></a></li>
+  <li><a href="#lessons-from-rggi" id="toc-lessons-from-rggi" class="nav-link" data-scroll-target="#lessons-from-rggi"><em>Lessons from RGGI</em></a></li>
+  <li><a href="#carbon-emissions-leakage" id="toc-carbon-emissions-leakage" class="nav-link" data-scroll-target="#carbon-emissions-leakage"><u>Carbon emissions leakage</u></a></li>
+  <li><a href="#impact-on-electricity-prices" id="toc-impact-on-electricity-prices" class="nav-link" data-scroll-target="#impact-on-electricity-prices"><u>Impact on electricity prices</u></a></li>
+  <li><a href="#lessons-from-the-eu-ets" id="toc-lessons-from-the-eu-ets" class="nav-link" data-scroll-target="#lessons-from-the-eu-ets"><em>Lessons from the EU ETS</em></a></li>
+  <li><a href="#carbon-emissions-leakage-1" id="toc-carbon-emissions-leakage-1" class="nav-link" data-scroll-target="#carbon-emissions-leakage-1"><u>Carbon emissions leakage</u></a></li>
+  <li><a href="#impact-on-electricity-prices-1" id="toc-impact-on-electricity-prices-1" class="nav-link" data-scroll-target="#impact-on-electricity-prices-1"><u>Impact on electricity prices</u></a></li>
+  <li><a href="#lessons-from-the-china-national-ets" id="toc-lessons-from-the-china-national-ets" class="nav-link" data-scroll-target="#lessons-from-the-china-national-ets"><em>Lessons from the China National ETS</em></a></li>
+  <li><a href="#carbon-emissions-leakage-2" id="toc-carbon-emissions-leakage-2" class="nav-link" data-scroll-target="#carbon-emissions-leakage-2"><u>Carbon emissions leakage</u></a></li>
+  <li><a href="#impact-on-electricity-prices-2" id="toc-impact-on-electricity-prices-2" class="nav-link" data-scroll-target="#impact-on-electricity-prices-2"><u>Impact on electricity prices</u></a></li>
+  </ul></li>
+  <li><a href="#methodology" id="toc-methodology" class="nav-link" data-scroll-target="#methodology"><strong>Methodology</strong></a>
+  <ul class="collapse">
+  <li><a href="#donor-pools-and-predictor-variables" id="toc-donor-pools-and-predictor-variables" class="nav-link" data-scroll-target="#donor-pools-and-predictor-variables"><em>Donor Pools and Predictor Variables</em></a></li>
+  <li><a href="#robustness-tests" id="toc-robustness-tests" class="nav-link" data-scroll-target="#robustness-tests"><em>Robustness tests</em></a></li>
+  </ul></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results"><strong>Results</strong></a>
+  <ul class="collapse">
+  <li><a href="#co2-emissions-scms" id="toc-co2-emissions-scms" class="nav-link" data-scroll-target="#co2-emissions-scms"><em>CO<sub>2</sub> Emissions SCMs</em></a></li>
+  <li><a href="#initial-entry-into-rggi" id="toc-initial-entry-into-rggi" class="nav-link" data-scroll-target="#initial-entry-into-rggi"><u>Initial Entry into RGGI</u></a></li>
+  <li><a href="#exit-from-rggi" id="toc-exit-from-rggi" class="nav-link" data-scroll-target="#exit-from-rggi"><u>Exit from RGGI</u></a></li>
+  <li><a href="#re-entry-into-rggi" id="toc-re-entry-into-rggi" class="nav-link" data-scroll-target="#re-entry-into-rggi"><u>Re-entry into RGGI</u></a></li>
+  </ul></li>
+  <li><a href="#electricity-imports-scms" id="toc-electricity-imports-scms" class="nav-link" data-scroll-target="#electricity-imports-scms"><em>Electricity Imports SCMs </em></a></li>
+  <li><a href="#appendix-a-rggi-structure-and-history" id="toc-appendix-a-rggi-structure-and-history" class="nav-link" data-scroll-target="#appendix-a-rggi-structure-and-history"><strong>Appendix A: RGGI Structure and History</strong></a></li>
+  <li><a href="#appendix-b-pjm-electricity-pricing-structure" id="toc-appendix-b-pjm-electricity-pricing-structure" class="nav-link" data-scroll-target="#appendix-b-pjm-electricity-pricing-structure"><strong>Appendix B: PJM Electricity Pricing Structure</strong></a></li>
+  <li><a href="#bibliography" id="toc-bibliography" class="nav-link" data-scroll-target="#bibliography"><strong>Bibliography</strong></a></li>
+  </ul></li>
+  <li>References</li>
+  </ul>
+</nav>
+</div>
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+</div>
+<main class="content" id="quarto-document-content">
+
+<!-- This file is intentionally empty. The APA title page for HTML output
+     is generated by frontmatter.lua. Do not add content here — it would
+     override the Lua-generated title block. -->
+
+
+<br>
+
+<br>
+
+<section id="title" class="level1 title unnumbered unlisted">
+<h1 class="title unnumbered unlisted">Capstone Draft</h1>
+<div class="Author">
+<br>
+
+<p>Hadia Khan</p>
+</div>
+<br>
+
+<br>
+
+</section>
+<section id="author-note" class="level1 unnumbered unlisted AuthorNote">
+<h1 class="unnumbered unlisted AuthorNote">Author Note</h1>
+<p></p>
+<br>
+</section>
+<section id="firstheader" class="level1 title unnumbered">
+<h1 class="title unnumbered">Capstone Draft</h1>
+<div class="text-center">
+<p><strong>A Volatile Climate: Estimating the Causal Impact of New Jersey’s RGGI Exit and Re-Entry on CO<sub>2</sub> Emissions and Electricity Imports</strong></p>
+<p>Hadia Khan</p>
+<p>Advisor: Dr.&nbsp;Gautam Sethi</p>
+<p>Second Reader: Dr.&nbsp;Jennifer Phillips</p>
+<p>January 10, 2027</p>
+</div>
+<section id="introduction" class="level2">
+<h2 data-anchor-id="introduction"><strong>Introduction</strong></h2>
+<div class="NoIndent">
+<p>The consequences of climate change loom over the present-day and future as the world falls short in its action to meet the Paris Agreement goals (United Nations Environment Programme, 2025). Carbon markets have emerged as a solution to incentivize greenhouse gas emission mitigation (Piris-Cabezas et al., 2023; Best et al., 2020). The Regional Greenhouse Gas Initiative (RGGI; 2008-present) is a cap-and-trade agreement focused on reducing CO<sub>2</sub> emissions in the power generating sector across 11 Eastern U.S. states (Regional Greenhouse Gas Initiative, n.d.-b). Appendix A provides an overview of its structure. New Jersey in particular has a unique relationship with the program: the state was an original member of RGGI during its establishment in December 2005, finalized withdrawal in December 2011, and officially resumed participation in January 2020 (New Jersey Office of the Governor, 2018; Murray &amp; Maniloff, 2015). This turbulent membership raises the question of whether such carbon markets are durable through political turnover. Moreover, there are concerns about effectiveness and impacts on electricity prices whose rise has been a major concern in the 2025 New Jersey gubernatorial election (Frazin, 2025; Center for Urban Policy Research, n.d.)</p>
+</div>
+<p>There is a lack of studies focused on the effect of New Jersey’s own membership changes and this paper seeks to answer the following utilizing the synthetic control method (Abadie et al., 2010): What was the causal impact of NJ’s 2009 entry to, 2011 exit from, and 2020 re-entry to RGGI on CO<sub>2</sub> emissions and electricity imports? Was there a significant difference in CO<sub>2</sub> emissions and electricity imports compared to a synthetic New Jersey?</p>
+<p>RGGI claims significant progress in mitigating carbon emissions. RGGI reports a 43% reduction in CO<sub>2</sub> emissions compared to a 2006-2008 baseline, or 50% since 2005 (RGGI, 2026; RGGI, n.d.-b) This is faster than the national trend of about ~20% (DiGangi, 2025). However, Murray &amp; Maniloff (2015) find that carbon emissions would only have been 24% high without RGGI.</p>
+<p>While RGGI has made progress in mitigating emissions within its borders, it has flaws in the form of leakage and its effect on electricity prices. PJM is one of the regional transmission organizations (RTOs) amongst RGGI states, but there are states within the PJM electricity market that do not participate in the RGGI emissions market. In the past, the RGGI allowance price was low enough that generation in RGGI states could still compete with generation in non-RGGI states, but as of the September 2026 auction, the allowance is at $37.65/short ton due to the Cost Containment Reserve allowances being used up (Song &amp; Hochman, 2025; RGGI, n.d.-d). Lower-emitting units within the PJM region that would otherwise be dispatched are disadvantaged in the energy market due to the high allowance price, and higher-emitting units are dispatched in their place. PJM’s operation structure increases wholesale electricity prices (see Appendix B).</p>
+<p>Subsequently, wholesale electricity disparities across PJM may influence emissions leakage. For example, New Jersey is part of PJM and RGGI, but its neighbor Pennsylvania is not part of RGGI despite also being a PJM member. While New Jersey closed various fossil fuel power plants for electricity generation, cheap fossil-fuel powered electricity could be imported to RGGI states from Pennsylvania, increasing emissions across the border (Murray &amp; Maniloff, 2015). A consultant modeling projection from Tabors Caramanis Rudkevich and commissioned by the New Jersey Business and Industry Association claimed that current membership to RGGI may be increasing emissions and costs to customers: Consumers face higher electricity prices due to the RGGI allowance imposed on generators, but without the benefit of truly reduced emissions within the region (Naden et al., 2026). This report, however, neglects to account for how a fixed allowance price could be established, how consumers costs are abated as a result of energy programs funded by RGGI allowance revenue, and how power plants would profit more in the absence of RGGI (Domeshek &amp; Stein, 2026). Electricity prices have been a major concern in New Jersey, in particular.</p>
+<p>In New Jersey, various factors impacted electricity prices related to generation capacity and load demand. The closure of coal and other fossil fuel power plants in hopes of large renewable energy project completion (i.e.&nbsp;offshore wind) that fell through led to scarcity of generation within the state and an increase in importing energy (Crowley, 2025). On top of that, PJM is struggling to connect new generation sources for transmission, particularly renewables, due to delays in the review process–some projects on backlog for five years–further reducing capacity (Rand et al., 2024). Nonetheless, load demand continues to rise but supply cannot keep up: New Jersey’s annual load demand is projected to increase by 23% between 2025 and 2035 which will influence electricity prices (PJM Resource Adequacy Planning Department, 2025). Factors such as existing renewable energy standards, the RTO system a state is a part of and its capacity-market prices, and how the distribution of energy generation is shaped composition-wise and geographically speak to outcomes in CO<sub>2</sub> emissions and emissions leakage in New Jersey. They are also confounders to estimating the effectiveness of the design of RGGI.</p>
+<p>On top of these electricity market complexities, carbon markets such as RGGI must still face political turnover. Governor Chris Christie—a Republican who served between two Democrats—removed New Jersey from RGGI in 2011. His successor, Governor Phil Murphy re-entered the state in RGGI in 2020. Christie justified his decision by claiming that the program was a “failure” despite results (Baussan, 2014). This raises the question of what could happen to RGGI if a future governor also decides that RGGI does not serve the state. While out of the scope of this analysis, it is worth studying how carbon markets can be designed to withstand such political volatility and remain effective for the sake of climate action.</p>
+<p>This study finds that…[placeholder] Chapter 1 begins by reviewing the literature on the effectiveness of RGGI and other international carbon markets in reducing carbon emissions and their impacts on emissions leakage. Chapter 2 explicates the design of the synthetic control models used as a basis to estimate the effect of New Jersey’s exit and re-entry on CO<sub>2</sub> emissions and electricity imports. Chapter 3 presents and interprets the results of the synthetic control models. Chapter 4 concludes with policy recommendations regarding the implications of [findings] and how the effectiveness of carbon markets like RGGI might be improved.</p>
+<div style="page-break-after: always;"></div>
+</section>
+<section id="the-effectiveness-of-international-carbon-markets-in-reducing-carbon-emissions-and-impacts-on-electricity-prices" class="level2">
+<h2 data-anchor-id="the-effectiveness-of-international-carbon-markets-in-reducing-carbon-emissions-and-impacts-on-electricity-prices"><strong>The Effectiveness of International Carbon Markets in Reducing Carbon Emissions and Impacts on Electricity Prices</strong></h2>
+<section id="the-durability-of-carbon-markets-in-the-u.s." class="level3">
+<h3 data-anchor-id="the-durability-of-carbon-markets-in-the-u.s."><em>The Durability of Carbon Markets in the U.S.</em></h3>
+<div class="NoIndent">
+<p>New Jersey is not the only state that struggled with joining and remaining in RGGI. Pennsylvania began entry into RGGI under Democratic Governor Tom Wolf’s administration in 2019 but the Commonwealth Court in 2023 blocked its implementation and the state officially withdrew in 2025 (RGGI, n.d.-c) Virginia’s history closely reflects New Jersey’s but played out over a much shorter time span: the state joined RGGI in 2021 under Democratic Governor Ralph Northam but was withdrawn by Republican Governor Glenn Youngkin in 2023 before rejoining in 2026 under Democratic Governor Abigail Spanberger (RGGI, n.d.-c)</p>
+</div>
+<p>New Jersey’s turbulent relationship with RGGI is mirrored in other attempts at carbon markets in the United States &amp; Canada. The Midwestern Greenhouse Gas Reduction Accord (MGGRA) was signed by six U.S. states and one Canadian province in 2007 and set out to create a cap-and-trade system. The Accord relied on the executive power of the governors/premier rather than legislative statutes, thus efforts failed to persist following the signatories’ departure from office in 2011, leading to a complete collapse (Rabe, 2015). If a few political champions were responsible for carrying a policy without popular support, there may be an overturning once they leave (Rabe, 2015). The Western Climate Initiative (WCI) had a more successful outcome. The WCI was created among seven U.S. states and four Canadian provinces in 2007 with California leading the charge. Many states failed to pass legislative authorization or enacted reversals following gubernatorial elections, resulting in a partial collapse of WCI (Rabe, 2015). The only remaining members after 2011 were California and Quebec. However, the sheer size of California’s economy and greenhouse gas emissions makes this one of the largest cap-and-trade systems in the world.</p>
+<p>California’s policy flexibility allowed it to stand the test of time. WCI was flexibly designed to gradually increase the percentage of allowances auctioned rather than freely allocated, the prices of the allowances, and the sectors covered (Rabe, 2015). WCI created an Allowance Price Containment Reserve like RGGI which improved constituency support, along with the auction revenues being invested in climate mitigation projects (Rabe, 2015). California hit its 2020 target of reducing its greenhouse gas emissions below 1990 levels, six years early in 2014 and levels continue to follow a decreasing trend (California Air Resources Board, 2026). These achievements, however, are an accumulated result of The Renewable Portfolio Standard Program, battery storage capacity growth, and energy efficiency standards and cannot be solely attributed to their Cap-and-Invest program (CARB, 2026). By including sectors such as fuels transport and electricity importers alongside industrial facilities and electricity generators, WCI has been able to be more stringent regarding leakage (Sousa &amp; Aguiar-Conraria, 2015). Under WCI, fuel and electricity prices had a positive response to carbon pricing: when the prices of fossil fuels, gasoline, and electricity decrease, their demand increases and the carbon price rises to suppress that demand—which aligns with the purpose of WCI (Sousa &amp; Aguiar-Conraria, 2015). Lessmann &amp; Kramer (2024) utilized SCM to estimate the effectiveness of California’s cap-and-trade program and found that the power sector’s emissions fell 48% below synthetic California but this was also facilitated by complementary policies.</p>
+</section>
+<section id="lessons-from-rggi" class="level3">
+<h3 data-anchor-id="lessons-from-rggi"><em>Lessons from RGGI</em></h3>
+</section>
+<section id="carbon-emissions-leakage" class="level3">
+<h3 data-anchor-id="carbon-emissions-leakage"><u>Carbon emissions leakage</u></h3>
+<div class="NoIndent">
+<p>PJM is the only RTO involved in RGGI where not all of its states are within it. Four PJM states participate in RGGI (Delaware, Maryland, New Jersey, and Virginia), while nine PJM states do not (Ohio, West Virginia, Kentucky, Indiana, Illinois, Michigan, North Carolina, Tennessee, and Pennsylvania). The other RTOs involved in RGGI are ISO New England where all members participate in RGGI (Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, and Vermont) and NYISO, which is a single-state ISO (New York). A Difference-in-Differences (DiD) study on PJM states Delaware and Maryland—while New Jersey was out of RGGI and Virginia had not yet joined—found that the RGGI program reduced CO<sub>2</sub> emissions by 19.1%, however, it was mainly a result of reduced coal inputs and emissions leakage rather than fuel switching (Huang &amp; Zhou, 2019). Moreover, Zhou &amp; Huang (2021) also found through DiD that for all RGGI participants from 2009-2017, there was a 13.43% reduction in total emissions of which 14.35% of emissions reduction was due to fuel switching and 43.11-85.65% was leaked into unregulated areas. Zhou &amp; Huang’s (2021) study is limited by the lack of modeling electricity import-export, vertical arrangement with electricity retailers, and long-term fuel buying contracts. Neither does it account for endogeneity issues where generation decisions affect electricity prices, and carbon prices affect emissions.</p>
+</div>
+<p>Lee &amp; Melstrom’s (2018) fill this gap by employing SCM to find that electricity imports increased after the establishment of RGGI in 2009, especially after the cap adjustment in 2014, meaning electricity production and carbon emissions increased outside of RGGI (Lee &amp; Melstrom, 2018). Lee &amp; Melstrom’s (2018) SCM drew from a restricted donor pool compared to an analysis on an individual firm level, but the SCM has the strength of ensuring comparison units are similar and the study was supplemented by a state-by-state case study to examine the heterogeneity of the effect of RGGI on electricity imports. This is further supported by Fell &amp; Maniloff’s (2018) DiD analysis that found coal plant capacity factors decreased substantially in the RGGI region following policy implementation while plants in Pennsylvania and Ohio saw capacity factor increase by 10% after controlling for input prices, demand, and other environmental rules. This increase in generation, however, was almost exclusively from natural gas combined cycle units and is independent of and additional to the effects of the boom in gas production due to fracking (Fell &amp; Maniloff, 2018).</p>
+<p>Lee &amp; Yu (2025) address managing leakage to reduce emissions and found through a Triple Differences approach that there is potential internal leakage as a result of excluding smaller power generators. PJM may also be a regulatory haven for RGGI states, allowing leakage (Lee &amp; Yu, 2025).</p>
+</section>
+<section id="impact-on-electricity-prices" class="level3">
+<h3 data-anchor-id="impact-on-electricity-prices"><u>Impact on electricity prices</u></h3>
+<div class="NoIndent">
+<p>RGGI’s implementation did not immediately hike electricity prices. Song &amp; Hochman (2025) employed DiD and found that the major shift in wholesale prices compared to non-RGGI states occurred after the cap was readjusted to 50% of its 2008 level in 2014 where there was a 0.68-5.57 cents/kWh or $6.81-55.66/MWh increase. This resulted from power generators struggling to transition away from the more efficient natural gas power plants, in contrast to the initial wave of closing the oldest and least efficient coal power plants in 2008 (Song &amp; Hochman, 2025). Moreover, this is attributed to when natural gas price volatility stabilized in 2014, and the market power of the RGGI allowance outweighed that of natural gas (Song &amp; Hochman, 2025). Song &amp; Hochman (2025) claim a more stringent cap will have greater impacts on electricity prices in the long run.</p>
+</div>
+</section>
+<section id="lessons-from-the-eu-ets" class="level3">
+<h3 data-anchor-id="lessons-from-the-eu-ets"><em>Lessons from the EU ETS</em></h3>
+<div class="NoIndent">
+<p>The EU is estimated to have emitted 11.5% less emissions than they would have in a world without the EU ETS (2005-present) from 2008-2016, with CO<sub>2</sub> emissions significantly dropping since at least 2008 (Bayer &amp; Aklin, 2020).</p>
+</div>
+</section>
+<section id="carbon-emissions-leakage-1" class="level3">
+<h3 data-anchor-id="carbon-emissions-leakage-1"><u>Carbon emissions leakage</u></h3>
+<div class="NoIndent">
+<p>It is difficult to conclude whether or not the EU ETS had significant leakage in the power sector. Wang &amp; Kuusi (2024) find that across Phases I-III of the EU ETS, despite reduced carbon intensity of exports and a relatively small increase in the carbon intensity of imports, there has been a net increase in total carbon content in EU’s trade as a result of leakage. However, this appears to have been an effect of an increase in volume of imports rather than carbon intensity. There are limited studies solely addressing the power sector, let alone leakage caused by the EU ETS. Initial allocation of allowances to the power sector was free to create initial buy-in from generators and discourage carbon leakage that would occur from importing cheaper electricity from outside of the EU, subsequently hurting the EU’s economy. The cement, aluminum, iron, steel, and fertilizer industries are more vulnerable to leakage than the power sector (Wråke et al., 2012).</p>
+</div>
+<p>The EU ETS’ large scope is a main factor to the limited leakage in the power sector. While EU countries bordering non-EU countries have the potential to create leakage from importing cheaper, more carbon-intensive electricity, Western European countries mainly trade electricity among each other as long-distance transmission from unregulated countries is implausible (Peretz, 2009). Moreover, the EU continues to have candidates to join; inclusion of more countries, such as those in South-East Europe could improve the effectiveness of the EU ETS in reducing emissions and leakage (Višković et al., 2017). For countries outside of the EU, the EU Green Deal proposed a carbon border adjustment mechanism (CBAM) to internalize a carbon price throughout value chains and address leakage completely; CBAM successfully entered into force on 1 January 2026 and would enable a complete phaseout of free allocation. Considering the EU’s energy import dependency (57%), CBAM could prove to be effective for the EU ETS (Eurostat, 2026).</p>
+</section>
+<section id="impact-on-electricity-prices-1" class="level3">
+<h3 data-anchor-id="impact-on-electricity-prices-1"><u>Impact on electricity prices</u></h3>
+<div class="NoIndent">
+<p>The EU ETS exhibits a positive relationship between the carbon price and electricity prices. As energy (i.e.&nbsp;natural gas, coal, and electricity) prices increase, the carbon price also increases which encourages the market to shift to less polluting generators in the long run, passing the cost from the generators to the final consumer (Amaddeo et al., 2025; Sousa &amp; Aguiar-Conraria, 2015). While Great Britain was still part of the EU, the wholesale electricity market was found to have 100% carbon cost pass-through rates for coal, gas, and allowance prices, prompting a clean energy transition (Guo &amp; Gissey, 2021). Arcos-Vargas et al.&nbsp;(2023) employed ARIMA/SARIMA models to forecast that in Spain in 2018, increases in the carbon price of €10, 20, or 30/ton, respectively, cause increases of 1.8%, 4.2% and 5.3% in the electricity price. Additionally, for every €10 increase in the price per ton of CO<sub>2</sub>, electricity prices increase by approximately €1/MWh, while simultaneously reducing emissions (1%) and demand of the system (0.5%). However, as a result of initial free allocation of allowances, many electricity firms received an overallocation and increased prices to earn windfall profits despite receiving their allowances for free (Sato et al., 2022).</p>
+</div>
+<p>While carbon prices in the EU have contributed to rising wholesale electricity prices, gas prices were more influential. Kuik et al.&nbsp;(2022) estimate contributions from increases in monthly average ETS prices to increases in the price of gas-fired electricity to only be between around 16-35% in the first six months of 2021. Accordingly, the impact of the ETS carbon price on electricity prices was less significant in EU member countries with less carbon-intensive electricity generation (i.e.&nbsp;France which relies heavily on nuclear energy) (Kuik et al.&nbsp;2022).</p>
+</section>
+<section id="lessons-from-the-china-national-ets" class="level3">
+<h3 data-anchor-id="lessons-from-the-china-national-ets"><em>Lessons from the China National ETS</em></h3>
+<div class="NoIndent">
+<p>The China National ETS was officially launched in 2021, becoming the largest emissions trading system in terms of volume of greenhouse gas emissions (International Carbon Action Partnership, n.d.) The China National ETS was preceded by a decade of regional pilot programs (2011-present) which operate separately, but alongside the National ETS.</p>
+</div>
+</section>
+<section id="carbon-emissions-leakage-2" class="level3">
+<h3 data-anchor-id="carbon-emissions-leakage-2"><u>Carbon emissions leakage</u></h3>
+<div class="NoIndent">
+<p>The pilot programs were effective in reducing production-based emissions and consumption-based emissions in the pilot provinces and cities but some leakage was present. The average treatment effect of the pilot programs through a DiD model was a reduction of 36.85 and 28.03 MtCO<sub>2</sub>, respectively on a provincial level from 2005-2015 (Gao et al., 2020). While this disparity implies leakage, the difference narrowing over time alludes to policy diffusion across China. Utilizing the Triple Differences method to account for unobserved time-varying shocks, Gao et al.&nbsp;(2020) found that the industries in the pilot provinces and cities have reduced their production-based emissions by 6.490 MtCO<sub>2</sub> and their consumption-based emissions by 4.558 MtCO<sub>2</sub> following the introduction of the ETS. On the other hand, Cao et al.&nbsp;(2021) found that ETS treated coal-fired power plants did not improve their coal efficiency after joining the pilots but did experience a reduction in coal consumption through electricity generation decrease. Leakage from pilot to non-pilot regions may be limited due to the strict regulatory hierarchy of the electricity sector (Cao et al., 2021).</p>
+</div>
+<p>While China National ETS is a more nascent system, Qin et al.&nbsp;(2025) employed multiple regression to find that the pilot programs had better performance in decreasing carbon intensity (0.07 vs 0.17 tons of CO<sub>2</sub> emitted per MWh produced for the national and pilot programs, respectively) and mitigation effects were stronger for high-emitting small units rather than low-emitting large units. This is relevant to the importance of regulated smaller generators in RGGI to reduce internal leakage. It is less certain whether it was energy efficiency improvements causing this reduction in carbon intensity due to the price signal of the ETS being weak, but reduced generation from coal power plants coinciding with an increase in generation from clean power plants certainly contributed (Qin et al., 2025; Cao et al., 2021). Economic development also weakened the effects of ETSs on carbon intensity reduction as marginal abatement becomes more costly in such circumstances (Qin et al., 2025). It is critical to acknowledge possible confounders such as China’s 2014 Ultra Low Emissions Standards for particulates, sulfur dioxide, and nitrogen oxides, National Specially Monitored Firms, ‘‘Green” dispatch pilots, plant exit, and conflation dynamics with tradable green certificates (TGCs) (Cao et al., 2021). In the case of RGGI, environmental regulations, renewable energy portfolio standards, and plant entry/exit should be considered in analysis of its effectiveness in mitigating CO<sub>2</sub> emissions.</p>
+</section>
+<section id="impact-on-electricity-prices-2" class="level3">
+<h3 data-anchor-id="impact-on-electricity-prices-2"><u>Impact on electricity prices</u></h3>
+<div class="NoIndent">
+<p>Liu (2026) and Wang et al.&nbsp;(2023) emphasize the importance of liberalizing the power sector in order to have effective carbon-to-electricity cost pass-through in China. In China, most generation and transmission is run by state-owned enterprises and on-grid electricity prices are set above marginal costs of power plants to ensure fixed cost recovery, in contrast to the fluctuating spot market based on demand in the U.S. and the EU. Nevertheless, government regulations such as energy efficiency and carbon intensity reduction goals must still be considered by planning authorities in dispatch systems (Cao et al., 2021). This allows for carbon costs to potentially still impact consumer decisions.</p>
+</div>
+<p>The literature emphasizes that across international carbon markets, related policy such as renewable portfolio standards, battery storage capacity growth, energy efficiency standards, as well as natural gas prices are key factors impacting both CO<sub>2</sub> emissions and electricity prices. Moreover, leakage across the borders of a cap-and-trade market can result from incomplete participation from RTOs and a lack of sectors and smaller firms within the scope. The robust examples of the EU and China have yet to have program withdrawal similar to what RGGI experienced (except for the UK which created its own Emissions Trading Scheme following Brexit). While SCM and DiD have been utilized to study the impact of RGGI on CO<sub>2</sub> emissions, electricity prices, and coal vs natural gas electricity generation, it has yet to be employed for the effect of <em>exit</em> and <em>re-entry</em> on CO<sub>2</sub> emissions and electricity imports, filling this gap.</p>
+<div style="page-break-after: always;"></div>
+</section>
+</section>
+<section id="methodology" class="level2">
+<h2 data-anchor-id="methodology"><strong>Methodology</strong></h2>
+<div class="NoIndent">
+<p>In order to better understand the effectiveness of RGGI for New Jersey, I will be utilizing the synthetic control method, or SCM (Abadie et al., 2010). SCM is a type of comparative analysis that is suitable for situations where we want to study the effect of a treatment on one unit but there is no single, comparable control unit to compare it to. SCM is particularly useful for assessing trends in aggregate units like a state and in situations where there is sufficient pre-treatment and post-treatment data (Abadie, 2021). SCM prevents specification searches because the synthetic control weights are locked in from the pre-treatment training period (Abadie, 2021) In contrast to a normal regression, there is no pre-treatment extrapolation of the unit of interest which can hurt the validity of the conclusions (Abadie, 2021) Also, when interpreting the results and treatment effect, there is transparency about the fit of the counterfactual which can advise on whether SCM is appropriate for the use or not (Abadie, 2021) SCM was most notably used to estimate the effect of California’s Tobacco Control Program on tobacco consumption and the economic impact of the 1990 German reunification on West Germany where in both cases no single state or country could provide a close approximation pre-treatment (Abadie et al., 2015; Abadie et al., 2010).</p>
+</div>
+<p>Alternative methods like Difference-in-Differences (DiD) have the flaw of comparing the treated unit to dissimilar units which leads to erroneous conclusions (Abadie et al., 2015). DiD assumes all units would follow the same trajectory for the outcome variable in the absence of treatment. This assumption is of concern for this application because many states may have diverging or converging trajectories of electricity imports for reasons separate from being a participant in RGGI. In addition, DiD cannot handle on-and-off treatments as is the case with New Jersey’s RGGI membership. When there are different stages of treatment, DiD cannot differentiate units that are in different treatment stages (those that have been treated earlier or will be treated in the future) and will compare the treated unit of interest to invalid control periods (Borusyak, Jaravel &amp; Spiess, 2021). SCM solves this problem through an explicit mechanism to choose comparison units and creates a single synthetic control using multiple untreated units. Stacked DiD, however, creates separate panels for each treatment event to prevent contamination and can be used as a robustness test for SCM analysis.</p>
+<p>SCM has some limitations that should be addressed. Regarding a sparse donor pool, the smaller number of untreated units allows for easier identification of potential factors for spillover effects (Abadie et al., 2015). However, an issue may arise with a small donor pool where the donor pool characteristics do not closely match the treated unit’s. Ben-Michael et al.&nbsp;(2021) propose bias correction for those synthetic control estimators through ridge regression (augmented synthetic control method). SCM also relies on the assumption that there is no anticipation to the intervention, no interference between units, and units that adopted similar interventions are excluded from the donor pool (Abadie, 2021). The former two are more difficult to fulfill for a policy that was announced before it became effective and that addresses complex energy market dynamics.</p>
+<p>Another limitation of SCM is that it can only model one outcome variable at a time despite correlation of other outcome variables. SCM will have to assume that carbon emissions and electricity imports are not correlated in order to produce separate SCM panels. Seemingly unrelated regression (SUR) addresses the correlation of more than one outcome variable (Zellner, 1962). SUR is a linear regression model that produces more than one regression equation, each with its own dependent variable and potentially unique predictor variables, that are linked through correlated errors which forces consistency across the outcomes but also compromises pre-treatment fitting. For example, in the case of New Jersey, it may choose donor states with similar electricity price shocks due to not being part of PJM but that has a completely different energy generation mix and, as a result, carbon emissions. When applied to SCM, SUR would force SCM to use a shared weight <span class="math inline">(W^*)</span> for both model donor pools and would utilize generalized least squares rather than ordinary least squares. This would have to be replicated separately for New Jersey’s exit and re-entry and further constrain optimization within each pre-treatment period. To address this correlation with SUR, in-space placebo tests can reveal if there are states experiencing price jumps along with emission jumps which can be attributed to events in narrative analysis.</p>
+<p>The ‘synth’ package in R will be used to perform the SCM. While finding a perfectly matching state for pre-treatment New Jersey is unlikely, a combination of characteristics from different states creates an artificial, but more accurate counterfactual for New Jersey. From a donor pool of states, two types of weights are assigned based on similarity to New Jersey’s pre-treatment characteristics. The nature of there being two types of weights to minimize makes this a nested optimization process, where each is dependent on the other:</p>
+<ol type="a">
+<li><p>The <strong>inner optimization</strong> focuses on minimizing the difference between the pre-intervention characteristics of New Jersey <span class="math inline">(X_1^*)</span> and the synthetic control state <span class="math inline">(X_0)</span> by assigning weights <span class="math inline">W</span> to each state: <span class="math inline">|X_1 - X_{0}W|</span>. A few matrices will be used in the process, where <span class="math inline">K</span> is the number of predictor values and <span class="math inline">J</span> is the number of donor states:</p>
+<ol type="i">
+<li><p>a <em>Kx1</em> matrix for New Jersey <span class="math inline">(X_1)</span>,</p></li>
+<li><p>a <em>KxJ</em> matrix for all of the donor states <span class="math inline">(X_2)</span>, and</p></li>
+<li><p>a <em>Jx1</em> matrix which lists the weights for each donor state based on its characteristics <span class="math inline">W</span>.</p></li>
+</ol></li>
+</ol>
+<p>When we multiply the matrix <span class="math inline">X_2</span> by the weight matrix, <span class="math inline">W</span>, the matrix collapses into a single synthetic vector unit <em>Kx1</em> that mimics <span class="math inline">X_1</span>. This allows us to do the following operation and attain the gaps in each predictor variable: <span class="math inline">(X_1 - X_{2}W)</span>.</p>
+<p>The SCM function will iteratively try various W’s to find the optimal weight matrix, <span class="math inline">W^*</span>, that minimizes the difference between the structural traits of New Jersey with the following formula: <span class="math inline">W^*(V) = (X_1 - X_2 W)' V (X_1 - X_2 W)</span>. The result is a single value which is the weighted sum of squared errors (WSSE) which should be as small as possible. This is essentially a squared distance calculation as it squares the gaps between the treatment unit and control unit and multiplies it by a matrix, <span class="math inline">V</span>, which holds the importance of each predictor variable. The prime symbol (‘) signifies that the matrix was transposed to allow for this squaring. The conditions for each donor state’s optimal weight should be greater than 0 and the sum of them should be equal to 1.</p>
+<ol start="2" type="a">
+<li>The <strong>outer optimization</strong> focuses on minimizing the mismatch between the historical trajectories of the outcome variable by assigning weights to each predictor value based on their importance in New Jersey’s pre-treatment trajectory of the outcome variable. This can be visualized in a <em>KxK</em> matrix where <span class="math inline">K</span> is the number of predictor variables. The diagonal values are the weight of each predictor variable <span class="math inline">(V)</span>.</li>
+</ol>
+<p>To build the pre-treatment timeline fit, a <em>Tx1</em> matrix is created for New Jersey <span class="math inline">(Y_1)</span> and a <em>TxJ</em> matrix for the donor states <span class="math inline">(Y_{con})</span> for <span class="math inline">T</span> time periods where the outcome of interest is <span class="math inline">Y_{jt}</span> for each state, <span class="math inline">j</span>, at time, <span class="math inline">t</span>. <span class="math inline">Y_{con} × W^∗</span> is the pre-treatment outcome fit derived from the optimal weights of each state; it also collapses into a <em>Tx1</em> matrix which we can compare to <span class="math inline">Y_1</span>. The process continues iteratively, changing the predictor variable weights in the <span class="math inline">V</span> matrix to minimize the timeline mismatch.</p>
+<p>The Mean Square Prediction Error (MSPE) is calculated across the timeline to track this error using the following formula:</p>
+<p><span class="math display">
+V^*= \frac{1}{T0} ∑^{T_0}_{t=1} (Y_{1t}− ∑^{J+1}_{j=2} w^∗_j(V)Y_{jt})^2
+</span></p>
+<p>This formula takes the mean of the squared difference between New Jersey’s outcome <span class="math inline">(Y_{1t})</span> and the synthetic control outcome (<span class="math inline">∑^{J+1}_{j=2}w^∗_{j}Y_{jt}</span> which is the sum of each donor state’s outcome, weighted to optimize its alignment with New Jersey’s pre-intervention characteristics) across the timeline. Each state receives the weight, <span class="math inline">w^*_{j}</span>, based on its characteristics’ similarity to New Jersey pre-intervention. For time, <span class="math inline">T_0</span> will be the pre-intervention time period and <span class="math inline">t&gt;0</span> is post-intervention.</p>
+<p>The difference between New Jersey’s trend of the dependent/outcome variable <span class="math inline">(Y_{1t})</span> and the control (<span class="math inline">∑^{J+1}_{j=2}w^∗_{j}Y_{jt}</span>), aka Synthetic New Jersey, will be the causal impact of its RGGI exit/re-entry. If <span class="math inline">α_{1t}</span> is the treatment effect of New Jersey, then <span class="math inline">α_{1t}=Y_{1t}−∑^{J+1}_{j=2}w^∗_{j}Y_{jt}</span>.</p>
+<section id="donor-pools-and-predictor-variables" class="level3">
+<h3 data-anchor-id="donor-pools-and-predictor-variables"><em>Donor Pools and Predictor Variables</em></h3>
+<div class="NoIndent">
+<p>In this case, I will be producing three synthetic control model panels, one for each of the three events: New Jersey’s initial entry into RGGI, New Jersey exiting RGGI, and New Jersey re-entering RGGI and resulting CO<sub>2</sub> emissions and electricity imports. Due to limited data, there will only be synthetic control models for New Jersey’s exit and re-entry to RGGI for electricity imports. Each synthetic control model will have to be run with different donor pools to create the counterfactual: for New Jersey exiting RGGI, the control donor pool will be other RGGI member states that remained and for New Jersey’s initial entry and re-entry into RGGI, the control donor pool will be from the rest of the United States that are non-RGGI members. The states actually used in the model will depend on the weights assigned in the pre-treatment training stage. I will exclude states in the RGGI donor pool for New Jersey’s exit that were not active from 2009-2012 (e.g.&nbsp;Pennsylvania and Virginia) and exclude states in the U.S. donor pool with similar carbon market interventions from 2000-2008 and 2012-2019 to New Jersey in its initial entry and re-entry, respectively; these time periods are the pre-treatment periods. States with carbon markets include California (Cap-and-Invest Program, 2012), Washington (Cap-and-Invest Program, 2023), Colorado (Air Pollutant Emission Notice (APEN) greenhouse gas emission fees on stationary sources, 2024), and Oregon (Climate Protection Plan, 2025) but only California will be excluded as all the other carbon markets were not established until after both pre-treatment periods. Moreover, fellow PJM states will be excluded for the CO<sub>2</sub> emissions model as leakage of emissions into these states will violate the assumption that treatment in one state will not affect emissions in another. States with renewable portfolio standards (RPS) or clean energy standards (CES) will still be included as almost all states have them (Center for Climate and Energy Solutions, n.d.)</p>
+</div>
+<p>There will be distinct predictor variables for the CO<sub>2</sub> emissions and electricity imports SCM models. These predictor variables should be relatively variable over time to capture a state’s characteristics but unaffected by New Jersey’s exit and re-entry from RGGI. The following factors determine carbon emissions and will be inputted into the CO<sub>2</sub> emissions models: monthly electricity generation mix percentage of natural gas/coal/nuclear, monthly total electricity generation (million British Thermal Units), annual heating and cooling degree days (HDD/CDD), and pre-treatment average CO<sub>2</sub> emissions (thousand metric tons). These factors help create a synthetic New Jersey with similar pre-treatment total electricity generation and fuel mix and CO<sub>2</sub> emissions. While more secondary, including variables to account for the weather profile can help SCM assign changes in CO<sub>2</sub> emissions to weather events rather than placing it on structural differences. All of this data was retrieved from the U.S. Energy Information Administration (EIA).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 1: Flow chart of how predictor variables influence the outcome variables, CO<sub>2</sub> emissions and electricity imports</figcaption>
+<p><img src="SCM%20flow%20chart.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<p>The following factors determine supply and demand of electricity as well as pricing influence and will be inputted into the electricity imports models: Citygate natural gas prices, monthly electricity generation mix percentage of natural gas/coal/nuclear, monthly total electricity generation (million British Thermal Units or MMBtu), monthly total electricity consumption (million kilowatt hours or million kWh), annual heating and cooling degree days (HDD/CDD), and pre-treatment average electricity imports (million kWh). Citygate natural gas prices are used instead of electric power sector prices because the electric power sector prices are often withheld by states for confidentiality while natural gas prices are more accessible and influential to the cost of electricity generation fueled by natural gas.</p>
+</section>
+<section id="robustness-tests" class="level3">
+<h3 data-anchor-id="robustness-tests"><em>Robustness tests</em></h3>
+<div class="NoIndent">
+<p>Robustness of economic models is critical to making policy decisions. The SCM can be verified through various tests, most commonly by performing a placebo policy experiment on the untreated states in the donor pool (Lessmann &amp; Kramer, 2024; Abadie et al., 2010). Through visualization of the experiment, we can determine if the test is significant if only the actual treated state’s effect is an outlier. A similar experiment can be done to the actual New Jersey, but using a set of years pre-RGGI events. Moreover, leaving a state out of the donor pool to see the difference in the model rules out the model relying too heavily on one state.</p>
+</div>
+<div style="page-break-after: always;"></div>
+</section>
+</section>
+<section id="results" class="level2">
+<h2 data-anchor-id="results"><strong>Results</strong></h2>
+<section id="co2-emissions-scms" class="level3">
+<h3 data-anchor-id="co2-emissions-scms"><em>CO<sub>2</sub> Emissions SCMs</em></h3>
+<p>[Paragraph summarizing all CO2 emissions findings] Table 1 lists the weights for each donor pool state and Table 2 lists the weights for each predictor variable in each SCM.</p>
+<table class="caption-top table">
+<caption>Table 1: Weights of each state in creating synthetic New Jersey in the CO<sub>2</sub> Emissions SCMs. *Carbon market (excluded), **PJM State (excluded)</caption>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 32%">
+<col style="width: 22%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Donor State</th>
+<th style="text-align: left;">Weight in initial entry SCM</th>
+<th style="text-align: left;">Weight in exit SCM</th>
+<th style="text-align: left;">Weight in re-entry SCM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Alabama</td>
+<td style="text-align: left;">0.008</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Alaska</td>
+<td style="text-align: left;">0.016</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Arizona</td>
+<td style="text-align: left;">0.009</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Arkansas</td>
+<td style="text-align: left;">0.008</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">California*</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Colorado</td>
+<td style="text-align: left;">0.005</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Connecticut</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.681</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Delaware**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Florida</td>
+<td style="text-align: left;">0.000</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.022</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Georgia</td>
+<td style="text-align: left;">0.007</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hawaii</td>
+<td style="text-align: left;">0.000</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Idaho</td>
+<td style="text-align: left;">0.248</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.273</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Illinois**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Indiana**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Iowa</td>
+<td style="text-align: left;">0.005</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Kansas</td>
+<td style="text-align: left;">0.006</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Kentucky**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Louisiana</td>
+<td style="text-align: left;">0.147</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Maine</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Maryland**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Massachusetts</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Minnesota</td>
+<td style="text-align: left;">0.006</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Mississippi</td>
+<td style="text-align: left;">0.011</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.493</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Missouri</td>
+<td style="text-align: left;">0.005</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Montana</td>
+<td style="text-align: left;">0.005</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nebraska</td>
+<td style="text-align: left;">0.007</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nevada</td>
+<td style="text-align: left;">0.007</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">New Hampshire</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">New Mexico</td>
+<td style="text-align: left;">0.005</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">New York</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.319</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">North Carolina**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">North Dakota</td>
+<td style="text-align: left;">0.004</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ohio**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Oklahoma</td>
+<td style="text-align: left;">0.006</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Oregon</td>
+<td style="text-align: left;">0.243</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pennsylvania**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rhode Island</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">South Carolina</td>
+<td style="text-align: left;">0.025</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.002</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">South Dakota</td>
+<td style="text-align: left;">0.006</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tennessee**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Texas</td>
+<td style="text-align: left;">0.011</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Utah</td>
+<td style="text-align: left;">0.004</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Vermont</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Virginia**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Washington</td>
+<td style="text-align: left;">0.185</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.210</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">West Virginia**</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Wisconsin</td>
+<td style="text-align: left;">0.006</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Wyoming</td>
+<td style="text-align: left;">0.004</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">0.000</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>Table 2: Weights of predictor variables in creating synthetic New Jersey in the CO<sub>2</sub> emissions SCMs.</caption>
+<colgroup>
+<col style="width: 39%">
+<col style="width: 23%">
+<col style="width: 16%">
+<col style="width: 19%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor Variable</th>
+<th style="text-align: left;">Weight in initial entry SCM</th>
+<th style="text-align: left;">Weight in exit SCM</th>
+<th style="text-align: left;">Weight in re-entry SCM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Percent electricity generation from coal</td>
+<td style="text-align: left;">0.064</td>
+<td style="text-align: left;">0.179</td>
+<td style="text-align: left;">0.083</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Percent electricity generation from natural gas</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">0.02</td>
+<td style="text-align: left;">0.076</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Percent electricity generation from nuclear</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">0.129</td>
+<td style="text-align: left;">0.002</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Total annual electricity generation</td>
+<td style="text-align: left;">0.029</td>
+<td style="text-align: left;">0.052</td>
+<td style="text-align: left;">0.03</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Annual HDD</td>
+<td style="text-align: left;">0.043</td>
+<td style="text-align: left;">0.25</td>
+<td style="text-align: left;">0.01</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Annual CDD</td>
+<td style="text-align: left;">0.025</td>
+<td style="text-align: left;">0.095</td>
+<td style="text-align: left;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pre-treatment emissions</td>
+<td style="text-align: left;">0.839</td>
+<td style="text-align: left;">0.275</td>
+<td style="text-align: left;">0.799</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="initial-entry-into-rggi" class="level3">
+<h3 data-anchor-id="initial-entry-into-rggi"><u>Initial Entry into RGGI</u></h3>
+<div class="NoIndent">
+<p>Once the predictor variables and outcome variable data for New Jersey and all donor states were assembled into a single data panel, synth produced the synthetic New Jersey and the treatment effect of New Jersey’s initial entry to RGGI. Weights were distributed across 27 states with Idaho (24.8%), Louisiana (14.7%), Oregon (24.3%), and Washington (18.5%) making up at least 10% each (Table 1). Pre-treatment emissions were the most weighted predictor variable at 83.9% and generation fuel percent from natural gas and nuclear were assigned no weight (Table 2). As synthetic New Jersey reflected actual New Jersey’s characteristics well, no augmented SCM was needed (Table 3).</p>
+</div>
+<table class="caption-top table">
+<caption>Table 3: Comparison of synthetic New Jersey and actual New Jersey characteristics in initial entry SCM.</caption>
+<colgroup>
+<col style="width: 40%">
+<col style="width: 29%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor Variable</th>
+<th style="text-align: left;">Synthetic NJ</th>
+<th style="text-align: left;">Actual NJ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Percent electricity generation from coal</td>
+<td style="text-align: left;">17.476%</td>
+<td style="text-align: left;">17.461%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Percent electricity generation from natural gas</td>
+<td style="text-align: left;">18.214%</td>
+<td style="text-align: left;">23.448%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Percent electricity generation from nuclear</td>
+<td style="text-align: left;">0.342%</td>
+<td style="text-align: left;">2.402%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Total annual electricity generation</td>
+<td style="text-align: left;">609.711 MMBtu</td>
+<td style="text-align: left;">609.693 MMBtu</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Annual HDD</td>
+<td style="text-align: left;">5167.763 days</td>
+<td style="text-align: left;">5167.375 days</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Annual CDD</td>
+<td style="text-align: left;">858.453 days</td>
+<td style="text-align: left;">858.125 days</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pre-treatment emissions</td>
+<td style="text-align: left;">18.930 thousand metric tons CO<sub>2e</sub></td>
+<td style="text-align: left;">18.930 thousand metric tons CO<sub>2e</sub></td>
+</tr>
+</tbody>
+</table>
+<p>According to the SCM, New Jersey’s initial entry into RGGI reduced CO2 emissions in the power sector following 2009 (Table 4, Figure 2-3). The placebo test verifies that this effect was a result of New Jersey exit from RGGI as most states experienced emissions following 2009 (Figure 4). It is important to note that the 2008 Recession is responsible for decreased emissions in 2008, as discussed in the literature, and a rebound of economic activity in 2009. However, New Jersey’s emissions remained below 2008 levels and decreased after 2010. Moreover, Alabama, Arkansas, Louisiana, and Nebraska have higher pre-treatment MSPE ratios than New Jersey (Table 5). This means that the post-treatment emissions greatly diverged from the synthetic control. When excluding 2008-2009 in the MSPE ratio, Arkansas, Florida, and Nebraska have MSPE ratios greater than NJ. These placebos which had MSPEs greater than five times New Jersey’s were excluded from the figures for validity. These high MSPEs are a result of outliers that had a poorly fit synthetic counterfactual which results in a large post-treatment effect as well. A total of _ abated emissions can be attributed to the RGGI launch.</p>
+<table class="caption-top table">
+<caption>Table 4: Annual treatment effect of New Jersey’s initial entry of RGGI</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Year Post-treatment</th>
+<th style="text-align: left;">Emissions (thousand metric tons CO<sub>2e</sub>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">2009</td>
+<td style="text-align: left;">-3.68223661</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2010</td>
+<td style="text-align: left;">-1.93133023</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2011</td>
+<td style="text-align: left;">-2.64227834</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 2: Synthetic control model of New Jersey’s emissions following initial entry to RGGI in 2009</figcaption>
+<p><img src="RGGIentrySCM.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 3: Treatment effect on New Jersey’s emissions following initial entry to RGGI in 2009</figcaption>
+<p><img src="RGGIentry_TreatmentEffect.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 4: Placebo test of initial entry into RGGI on New Jersey and donor states’ emissions</figcaption>
+<p><img src="RGGIentry_Placebo.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<table class="caption-top table">
+<caption>Table 5: MSPE ratios of New Jersey SCM and placebo tests for RGGI initial entry</caption>
+<colgroup>
+<col style="width: 17%">
+<col style="width: 31%">
+<col style="width: 51%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">State</th>
+<th style="text-align: left;">MSPE Post-Pre Treatment Ratio</th>
+<th style="text-align: left;">MSPE Post-Pre Treatment Ratio excluding 2008-2009</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Alabama</td>
+<td style="text-align: left;">23.66785333</td>
+<td style="text-align: left;">2.746899784</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Alaska</td>
+<td style="text-align: left;">1.28398955</td>
+<td style="text-align: left;">1.384118972</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Arizona</td>
+<td style="text-align: left;">2.66237530</td>
+<td style="text-align: left;">2.776191626</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Arkansas</td>
+<td style="text-align: left;">37.79451713</td>
+<td style="text-align: left;">58.930203997</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Colorado</td>
+<td style="text-align: left;">3.48573117</td>
+<td style="text-align: left;">2.307889164</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Florida</td>
+<td style="text-align: left;">15.75939486</td>
+<td style="text-align: left;">39.401698097</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Georgia</td>
+<td style="text-align: left;">2.63880682</td>
+<td style="text-align: left;">2.761447104</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hawaii</td>
+<td style="text-align: left;">4.79514682</td>
+<td style="text-align: left;">7.853215132</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Idaho</td>
+<td style="text-align: left;">0.87337068</td>
+<td style="text-align: left;">0.881891755</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Iowa</td>
+<td style="text-align: left;">2.70274306</td>
+<td style="text-align: left;">7.637790618</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Kansas</td>
+<td style="text-align: left;">1.69751524</td>
+<td style="text-align: left;">2.116721878</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Louisiana</td>
+<td style="text-align: left;">27.80621367</td>
+<td style="text-align: left;">37.531040870</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Minnesota</td>
+<td style="text-align: left;">8.28986345</td>
+<td style="text-align: left;">14.084882043</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mississippi</td>
+<td style="text-align: left;">5.79282024</td>
+<td style="text-align: left;">6.600304627</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Missouri</td>
+<td style="text-align: left;">6.24416545</td>
+<td style="text-align: left;">8.042736309</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Montana</td>
+<td style="text-align: left;">1.91707676</td>
+<td style="text-align: left;">2.018450638</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nebraska</td>
+<td style="text-align: left;">63.85042716</td>
+<td style="text-align: left;">88.037490280</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nevada</td>
+<td style="text-align: left;">4.39952714</td>
+<td style="text-align: left;">6.544034481</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">New Mexico</td>
+<td style="text-align: left;">4.35406970</td>
+<td style="text-align: left;">1.464998442</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">North Dakota</td>
+<td style="text-align: left;">1.30055398</td>
+<td style="text-align: left;">0.230795874</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Oklahoma</td>
+<td style="text-align: left;">0.72659328</td>
+<td style="text-align: left;">0.008313891</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Oregon</td>
+<td style="text-align: left;">1.01928194</td>
+<td style="text-align: left;">1.649984168</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">South Carolina</td>
+<td style="text-align: left;">3.93640425</td>
+<td style="text-align: left;">3.169771425</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">South Dakota</td>
+<td style="text-align: left;">0.76959238</td>
+<td style="text-align: left;">0.973623738</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Texas</td>
+<td style="text-align: left;">1.17402593</td>
+<td style="text-align: left;">1.259562727</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Utah</td>
+<td style="text-align: left;">0.07424916</td>
+<td style="text-align: left;">0.081711552</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Washington</td>
+<td style="text-align: left;">1.97466108</td>
+<td style="text-align: left;">2.666049170</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Wisconsin</td>
+<td style="text-align: left;">0.93293216</td>
+<td style="text-align: left;">0.001315278</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Wyoming</td>
+<td style="text-align: left;">0.66050455</td>
+<td style="text-align: left;">0.820144796</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>New Jersey</em></td>
+<td style="text-align: left;"><em>19.64360489</em></td>
+<td style="text-align: left;"><em>15.180512516</em></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="exit-from-rggi" class="level3">
+<h3 data-anchor-id="exit-from-rggi"><u>Exit from RGGI</u></h3>
+<div class="NoIndent">
+<p>The SCM for New Jersey’s exit from RGGI has a much smaller donor pool. Only Connecticut and New York were weighted into the SCM for synthetic New Jersey and pre-treatment emissions were the predictor variable with the most weight, followed closely by HDD which determines the power needed for heating (Table 1). While Connecticut and New York hold the most weight, removing either from the SCM still resulted in a close pre-treatment fit to actual New Jersey with weights distributed across the other states. Due to the close similarity in predictor variables across the actual New Jersey and Synthetic NJ, no augmented SCM was needed (Table 6).</p>
+</div>
+<table class="caption-top table">
+<caption>Table 6: Comparison of synthetic New Jersey and actual New Jersey characteristics in exit SCM</caption>
+<colgroup>
+<col style="width: 40%">
+<col style="width: 29%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor Variable</th>
+<th style="text-align: left;">Synthetic NJ</th>
+<th style="text-align: left;">Actual NJ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Percent electricity generation from coal</td>
+<td style="text-align: left;">6.884%</td>
+<td style="text-align: left;">8.729%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Percent electricity generation from natural gas</td>
+<td style="text-align: left;">29.335%</td>
+<td style="text-align: left;">29.544%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Percent electricity generation from nuclear</td>
+<td style="text-align: left;">47.776%</td>
+<td style="text-align: left;">57.484%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Total annual electricity generation</td>
+<td style="text-align: left;">640.398 MMBtu</td>
+<td style="text-align: left;">616.164 MMBtu</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Annual HDD</td>
+<td style="text-align: left;">5791.408 days</td>
+<td style="text-align: left;">5069.333 days</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Annual CDD</td>
+<td style="text-align: left;">655.093 days</td>
+<td style="text-align: left;">948.667 days</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pre-treatment emissions</td>
+<td style="text-align: left;">16.072 thousand metric tons CO<sub>2e</sub></td>
+<td style="text-align: left;">16.063 thousand metric tons CO<sub>2e</sub></td>
+</tr>
+</tbody>
+</table>
+<pre><code>According to the SCM, New Jersey’s exit from RGGI increased CO2 emissions in the power sector with noticeable increases in emissions following 2012 (Table 7, Figure 5-6). The placebo test verifies that this effect was a result of New Jersey exiting RGGI as no other RGGI states experienced such an increase in emissions (Figure 7). Moreover, the post-treatment to pre-treatment MSPE ratio of New Jersey is much greater than the other RGGI states, except for Connecticut which is a close second (Table 8). A total of _ additional emissions can be attributed to the RGGI exit.</code></pre>
+<table class="caption-top table">
+<caption>Table 7: Annual treatment effect of New Jersey’s exit from RGGI</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Year Post-treatment</th>
+<th style="text-align: left;">Emissions (thousand metric tons CO<sub>2e</sub>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">2012</td>
+<td style="text-align: left;">-0.3615685</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2013</td>
+<td style="text-align: left;">0.2377676</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2014</td>
+<td style="text-align: left;">2.4770595</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2015</td>
+<td style="text-align: left;">3.5188893</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2016</td>
+<td style="text-align: left;">6.0587047</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2017</td>
+<td style="text-align: left;">5.3984693</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2018</td>
+<td style="text-align: left;">4.0733958</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2019</td>
+<td style="text-align: left;">5.1513776</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 5: Synthetic control model of New Jersey’s emissions following exit from RGGI in 2012</figcaption>
+<p><img src="RGGIexitSCM.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 6: Treatment effect on New Jersey’s emissions following exit from RGGI in 2012</figcaption>
+<p><img src="RGGIexit_TreatmentEffect.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 7: Placebo test of exit from RGGI on New Jersey and donor states’ emissions</figcaption>
+<p><img src="RGGIexit_Placebo.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<table class="caption-top table">
+<caption>Table 8: MSPE ratios of New Jersey SCM and placebo tests for RGGI exit</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">State</th>
+<th style="text-align: left;">MSPE Post-Pre Treatment Ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Connecticut</td>
+<td style="text-align: left;">49.2291793</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Maine</td>
+<td style="text-align: left;">2.5437925</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Massachusetts</td>
+<td style="text-align: left;">3.6247149</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">New Hampshire</td>
+<td style="text-align: left;">19.7077884</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">New York</td>
+<td style="text-align: left;">0.8265057</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rhode Island</td>
+<td style="text-align: left;">1.8764585</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Vermont</td>
+<td style="text-align: left;">0.3433537</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">New Jersey</td>
+<td style="text-align: left;">52.8113199</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="re-entry-into-rggi" class="level3">
+<h3 data-anchor-id="re-entry-into-rggi"><u>Re-entry into RGGI</u></h3>
+<div class="NoIndent">
+<p>For the re-entry SCM, the donor pool expanded, and the weights for the predictor variables changed as a result. The pre-treatment emissions had a much larger weight of almost 80% while the influence of the other variables dropped, CDD having no weight (Table 2). Idaho (27.3%), Mississippi (49.3%), and Washington (21.0%) had the most weight for synthetic New Jersey, with additional but smaller weight from Florida and South Carolina (Table 1). Due to the close similarity in predictor variables—particularly for the most weighted ones—across the actual New Jersey and Synthetic NJ, no augmented SCM was needed (Table 9).</p>
+</div>
+<table class="caption-top table">
+<caption>Table 9: Comparison of synthetic New Jersey and actual New Jersey characteristics in re-entry SCM</caption>
+<colgroup>
+<col style="width: 40%">
+<col style="width: 29%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor Variable</th>
+<th style="text-align: left;">Synthetic NJ</th>
+<th style="text-align: left;">Actual NJ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Percent electricity generation from coal</td>
+<td style="text-align: left;">9.024%</td>
+<td style="text-align: left;">2.693%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Percent electricity generation from natural gas</td>
+<td style="text-align: left;">39.748%</td>
+<td style="text-align: left;">40.694%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Percent electricity generation from nuclear</td>
+<td style="text-align: left;">11.426%</td>
+<td style="text-align: left;">51.017%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Total annual electricity generation</td>
+<td style="text-align: left;">558.113 MMBtu</td>
+<td style="text-align: left;">654.136 MMBtu</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Annual HDD</td>
+<td style="text-align: left;">4113.138 days</td>
+<td style="text-align: left;">5053.125 days</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Annual CDD</td>
+<td style="text-align: left;">1409.905 days</td>
+<td style="text-align: left;">949.250 days</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pre-treatment emissions</td>
+<td style="text-align: left;">16.825 thousand metric tons CO<sub>2e</sub></td>
+<td style="text-align: left;">16.866 thousand metric tons CO<sub>2e</sub></td>
+</tr>
+</tbody>
+</table>
+<pre><code>According to the SCM, New Jersey’s re-entry to RGGI resulted in decreased CO2 emissions in the power sector with noticeable decreases in emissions following 2022 (Table 10, Figures 8-9). It is important to note the reduction in emissions prior to RGGI taking effect again in 2020 occurred in part due to the COVID-19 pandemic. Emissions across most U.S. states then rebounded through 2022, but New Jersey’s emissions remained below 2019 levels as seen in the placebo tests (Figure 10). The package synth did not allow for binary variables to confounding events, however, calculating the post-treatment to pre-treatment MSPE ratios including and excluding the years 2020 and 2021 reveals that New Jersey re-entering RGGI still had a large effect compared to the other states (Table 11). While Montana has a close unedited MSPE ratio to New Jersey, no state’s MSPE ratio is close to New Jersey’s when excluding 2020-2021. A total of _ abated emissions can be attributed to re-entering RGGI. </code></pre>
+<table class="caption-top table">
+<caption>Table 10: Annual treatment effect of New Jersey’s re-entry to RGGI</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Year Post-treatment</th>
+<th style="text-align: left;">Emissions (thousand metric tons CO<sub>2e</sub>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">2020</td>
+<td style="text-align: left;">-4.2374316</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2021</td>
+<td style="text-align: left;">-3.7702219</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2022</td>
+<td style="text-align: left;">-3.3916985</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2023</td>
+<td style="text-align: left;">-4.8155563</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2024</td>
+<td style="text-align: left;">-6.1306608</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 8: Synthetic control model of New Jersey’s emissions following re-entry to RGGI in 2020</figcaption>
+<p><img src="RGGIreentrySCM.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 9: Treatment effect on New Jersey’s emissions following re-entry to RGGI in 2020</figcaption>
+<p><img src="RGGIreentry_TreatmentEffect.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 10: Placebo test of re-entry into RGGI on New Jersey and donor states’ emissions</figcaption>
+<p><img src="RGGIreentry_Placebo.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<table class="caption-top table">
+<caption>Table 11: MSPE ratios of New Jersey SCM and placebo tests for RGGI re-entry</caption>
+<colgroup>
+<col style="width: 16%">
+<col style="width: 31%">
+<col style="width: 52%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">State</th>
+<th style="text-align: left;">MSPE Post-Pre Treatment Ratio</th>
+<th style="text-align: left;">MSPE Post-Pre Treatment Ratio excluding 2020-2021</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Alabama</td>
+<td style="text-align: left;">1.8909035</td>
+<td style="text-align: left;">1.89891948</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Alaska</td>
+<td style="text-align: left;">0.9492315</td>
+<td style="text-align: left;">1.38382957</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Arizona</td>
+<td style="text-align: left;">9.7344196</td>
+<td style="text-align: left;">9.85600237</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Arkansas</td>
+<td style="text-align: left;">1.2068610</td>
+<td style="text-align: left;">0.04394869</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Colorado</td>
+<td style="text-align: left;">9.3028687</td>
+<td style="text-align: left;">11.96317198</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Florida</td>
+<td style="text-align: left;">2.9936657</td>
+<td style="text-align: left;">4.55531019</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Georgia</td>
+<td style="text-align: left;">15.8768253</td>
+<td style="text-align: left;">12.46503708</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hawaii</td>
+<td style="text-align: left;">3.4180050</td>
+<td style="text-align: left;">4.89725739</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Idaho</td>
+<td style="text-align: left;">0.2039071</td>
+<td style="text-align: left;">0.15176895</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Iowa</td>
+<td style="text-align: left;">2.8544738</td>
+<td style="text-align: left;">2.00357415</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Kansas</td>
+<td style="text-align: left;">0.2935066</td>
+<td style="text-align: left;">0.32013508</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Louisiana</td>
+<td style="text-align: left;">3.2033344</td>
+<td style="text-align: left;">4.29502434</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Minnesota</td>
+<td style="text-align: left;">5.8881953</td>
+<td style="text-align: left;">9.10620921</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mississippi</td>
+<td style="text-align: left;">5.5221166</td>
+<td style="text-align: left;">7.08447579</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Missouri</td>
+<td style="text-align: left;">7.2695214</td>
+<td style="text-align: left;">10.71150209</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Montana</td>
+<td style="text-align: left;">18.7056084</td>
+<td style="text-align: left;">7.24445535</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nebraska</td>
+<td style="text-align: left;">1.2957342</td>
+<td style="text-align: left;">1.79385839</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nevada</td>
+<td style="text-align: left;">5.4877061</td>
+<td style="text-align: left;">3.18648602</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">New Mexico</td>
+<td style="text-align: left;">3.9510630</td>
+<td style="text-align: left;">6.37453022</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">North Dakota</td>
+<td style="text-align: left;">10.2849968</td>
+<td style="text-align: left;">11.35129767</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Oklahoma</td>
+<td style="text-align: left;">1.4968291</td>
+<td style="text-align: left;">1.35484127</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Oregon</td>
+<td style="text-align: left;">1.2725537</td>
+<td style="text-align: left;">2.04351933</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">South Carolina</td>
+<td style="text-align: left;">1.5975580</td>
+<td style="text-align: left;">2.46621720</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">South Dakota</td>
+<td style="text-align: left;">1.1345694</td>
+<td style="text-align: left;">0.83180722</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Texas</td>
+<td style="text-align: left;">0.7081987</td>
+<td style="text-align: left;">0.76017704</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Utah</td>
+<td style="text-align: left;">3.0198178</td>
+<td style="text-align: left;">0.85134852</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Washington</td>
+<td style="text-align: left;">0.4981384</td>
+<td style="text-align: left;">0.73707127</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Wisconsin</td>
+<td style="text-align: left;">0.7549700</td>
+<td style="text-align: left;">0.73981727</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Wyoming</td>
+<td style="text-align: left;">6.2555001</td>
+<td style="text-align: left;">3.90538063</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>New Jersey</em></td>
+<td style="text-align: left;"><em>22.8600073</em></td>
+<td style="text-align: left;"><em>26.36512</em></td>
+</tr>
+</tbody>
+</table>
+<p>While synth is unable to combine multiple events into a single SCM, Figure 11 overlays New Jersey’s actual CO<sub>2</sub> emissions with the synthetic New Jersey scenarios to analyze how its membership changes impacted CO<sub>2</sub> emissions in the power sector from 2009-2024. New Jersey CO<sub>2</sub> emissions from the power sector as of 2024 were less than if the state never launched RGGI in 2009, emphasizing its effectiveness. The counterfactual for if New Jersey never exited RGGI in 2012 shoots above New Jersey’s actual emissions following 2020, contrary to the expected outcome of being a lower emissions scenario. This may be due to the fact that the COVID-19 pandemic was unable to be factored into the SCM and so the resulting staggering drop in emissions in 2020 allowed New Jersey to reduce total emissions without participating in RGGI. Finally, it is evident that New Jersey’s actual emissions are much lower than if they had remained out of RGGI post-2020; but once again, synth did not account for significant events that impacted economic activities and emissions such as the COVID-19 pandemic.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<figcaption>Figure 11: Combined panel of all synthetic New Jersey scenarios with the actual NJ CO<sub>2</sub> emissions</figcaption>
+<p><img src="EmissionsSCMs.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</section>
+</section>
+<section id="electricity-imports-scms" class="level2">
+<h2 data-anchor-id="electricity-imports-scms"><em>Electricity Imports SCMs </em></h2>
+<div style="page-break-after: always;"></div>
+</section>
+<section id="appendix-a-rggi-structure-and-history" class="level2">
+<h2 data-anchor-id="appendix-a-rggi-structure-and-history"><strong>Appendix A: RGGI Structure and History</strong></h2>
+<table class="caption-top table">
+<caption>Table 12: RGGI Membership History</caption>
+<colgroup>
+<col style="width: 22%">
+<col style="width: 45%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>State</th>
+<th>Membership Years</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Connecticut</td>
+<td>2005-present</td>
+</tr>
+<tr class="even">
+<td>Delaware</td>
+<td>2005-present</td>
+</tr>
+<tr class="odd">
+<td>Maine</td>
+<td>2005-present</td>
+</tr>
+<tr class="even">
+<td>Massachusetts</td>
+<td>2005-present</td>
+</tr>
+<tr class="odd">
+<td>New Hampshire</td>
+<td>2005-present</td>
+</tr>
+<tr class="even">
+<td>New Jersey</td>
+<td><ul>
+<li>2005-2012</li>
+<li>2020-present</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td>New York</td>
+<td>2005-present</td>
+</tr>
+<tr class="even">
+<td>Pennsylvania</td>
+<td>Never achieved implementation</td>
+</tr>
+<tr class="odd">
+<td>Rhode Island</td>
+<td>2005-present</td>
+</tr>
+<tr class="even">
+<td>Vermont</td>
+<td>2005-present</td>
+</tr>
+<tr class="odd">
+<td>Virginia</td>
+<td><ul>
+<li>2021-2023</li>
+<li>2026-present</li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+<div class="NoIndent">
+<p>RGGI is a cap-and-trade agreement which aims to achieve the most efficient and cost-effective level of CO<sub>2</sub> emissions abatement. From an economic perspective, CO<sub>2</sub> emissions are a negative externality, and the act of reducing CO<sub>2</sub> emissions can be incentivized by internalizing those costs into their price (Aldy &amp; Stavins, 2012). The first of two main approaches to accomplish this is for the government to set a strict limit to these emissions that all emitters must abide by, regardless of how much it costs them to abate. The second approach is to impose a tax per unit of emissions to encourage emitters to abate and avoid these costs. A cap-and-trade system has a government or regional authority establish a cap on the quantity of emissions allowed for certain sectors within a certain time period (e.g.&nbsp;a year) and requires an allowance to be purchased for each unit of emissions (RGGI, n.d.-a) While the marginal abatement cost is high for some firms, firms with a lower marginal abatement cost can abate more (Aldy &amp; Stavins, 2012). The most efficient level of abatement is achieved by setting the allowance price equal to the marginal damage to society while cost-effectiveness is achieved by equalizing marginal abatement costs across all emitters to have minimal aggregate abatement costs (Schmalensee &amp; Stavins, 2015).</p>
+</div>
+<p>RGGI has several components to ensure that CO<sub>2</sub> emissions are reduced over time, allowance prices are contained, and revenue is used to further the mission of climate change mitigation. In RGGI, the cap applied to participating states was set to decrease 2.5% per year until 2019 with post-2019 adjustments established through program review (Schmalensee &amp; Stavins, 2015). Starting in 2027, the cap will decline approximately 10.5% of the 2025 budget annually through 2033, followed by an annual 3% cap decline of the 2025 budget from 2034 through 2037 (RGGI, 2025). RGGI auctions allowances quarterly which authorize the emission of one short ton of CO<sub>2</sub>—from fossil fuel-fired electric power generators with a capacity of at least 25 megawatts—at a price that clears the market—the hard price floor (RGGI, n.d.-a) These allowances can later be traded amongst firms to maximize abatement at a minimal aggregate cost across the power sector (RGGI, n.d.-a) In addition, RGGI created a soft price ceiling and soft price floor for the allowances: The Cost Containment Reserve (CCR; effective 2014) releases additional allowances when auction prices are too high and the Emissions Containment Reserve (ECR; effective 2021) withholds allowances if the price is too low (RGGI, n.d.-a) Moreover, unsold allowances are permanently retired after three years which automatically reduces the cap over time (RGGI, n.d.-a) A key benefit from the cap-and-trade system is that the revenue collected from these allowances has the potential to build a clean energy or climate resilient economy. RGGI requires member-states to auction at least 25 percent of their allowances for the purpose of developing energy efficiency, renewable energy, and other climate change initiatives (Schmalensee &amp; Stavins, 2015).</p>
+<p>RGGI encountered turbulence from the start in the first compliance period where the initial cap set in 2005 (188 million short tons) for implementation in 2009 overestimated the actual emissions (124 million short tons) by 34% due to already reducing electricity demand as a result of energy-efficiency advancement, the Great Recession of 2008, and expansion of natural gas and clean energy (Febrizio, 2015; New York State Energy Research and Development Authority, 2010). However, the 2012 Program Review following the first compliance period allowed it to recover from this overallocation issue by removing excess allowances permanently, cutting the emissions cap 45% for 2014 to 91 million short tons, and creating the CCR to withhold a price floor (Narassimhan, E. et al., 2018).</p>
+<div style="page-break-after: always;"></div>
+</section>
+<section id="appendix-b-pjm-electricity-pricing-structure" class="level2">
+<h2 data-anchor-id="appendix-b-pjm-electricity-pricing-structure"><strong>Appendix B: PJM Electricity Pricing Structure</strong></h2>
+<div class="NoIndent">
+<p>PJM’s operations result in higher electricity prices for its residents (PJM, 2018). PJM dispatches electricity on a fuel-blind, least-cost security-constrained-economic-dispatch (SCED) (PJM Day-Ahead and Real-Time Market Operations, 2022). While this might imply lower electricity prices, the opposite effect usually takes hold. PJM’s Real-Time and Day-Ahead Energy Market prices are determined using Locational Marginal Pricing (LMP) which includes the cost of energy, transmission congestion, and line losses for each node (PJM, 2025). When a high-cost generator happens to be the marginal unit that clears the market, its higher bid sets the LMP for that specific zone—including for the generators with lower costs—spiking the wholesale LMP in its zone (Joseph, 2023). In a state as congested as New Jersey with high electricity demand, high-cost plants often must be dispatched to maintain grid stability.</p>
+</div>
+<p>Moreover, carbon pricing is embedded in individual power plants’ financial bids as part of the variable operating cost, making electricity from a RGGI-participating power plant more expensive than electricity from an emissions-equivalent non-RGGI state power plant. In the case that a high-cost RGGI-participating power plant is dispatched and sets the LMP for its zone, it will increase the wholesale electricity price.</p>
+<div style="page-break-after: always;"></div>
+</section>
+<section id="bibliography" class="level2">
+<h2 data-anchor-id="bibliography"><strong>Bibliography</strong></h2>
+<p>Note: still need to link in-text references to list</p>
+</section>
+</section>
+<section class="level1">
+<h1>References</h1>
+<p>References marked with an asterisk indicate studies included in the meta-analysis.</p>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-abadie_using_2021" class="csl-entry" role="listitem">
+Abadie, A. (2021). Using <span>Synthetic</span> <span>Controls</span>: <span>Feasibility</span>, <span>Data</span> <span>Requirements</span>, and <span>Methodological</span> <span>Aspects</span>. <em>Journal of Economic Literature</em>, <em>59</em>(2), 391–425. <a href="https://doi.org/10.1257/jel.20191450">https://doi.org/10.1257/jel.20191450</a>
+</div>
+<div id="ref-abadie_synthetic_2010" class="csl-entry" role="listitem">
+Abadie, A., Diamond, A., &amp; Hainmueller, J. (2010). Synthetic <span>Control</span> <span>Methods</span> for <span>Comparative</span> <span>Case</span> <span>Studies</span>: <span>Estimating</span> the <span>Effect</span> of <span>California</span>’s <span>Tobacco</span> <span>Control</span> <span>Program</span>. <em>Journal of the American Statistical Association</em>, <em>105</em>(490), 493–505. <a href="https://doi.org/10.1198/jasa.2009.ap08746">https://doi.org/10.1198/jasa.2009.ap08746</a>
+</div>
+<div id="ref-abadie_comparative_2014" class="csl-entry" role="listitem">
+Abadie, A., Diamond, A., &amp; Hainmueller, J. (2014). Comparative <span>Politics</span> and the <span>Synthetic</span> <span>Control</span> <span>Method</span>. <em>American Journal of Political Science</em>, <em>59</em>(2), 495–510. <a href="https://doi.org/10.1111/ajps.12116">https://doi.org/10.1111/ajps.12116</a>
+</div>
+<div id="ref-us_energy_information_administration_api_nodate" class="csl-entry" role="listitem">
+Administration, U. S. E. I. (n.d.). <em><span>API</span> <span>Dashboard</span></em>. Retrieved November 15, 2026, from <a href="https://www.eia.gov/opendata/browser/">https://www.eia.gov/opendata/browser/</a>
+</div>
+<div id="ref-aldy_promise_2011" class="csl-entry" role="listitem">
+Aldy, J., &amp; Stavins, R. (2011). <em>The <span>Promise</span> and <span>Problems</span> of <span>Pricing</span> <span>Carbon</span>: <span>Theory</span> and <span>Experience</span></em>. <a href="https://doi.org/10.3386/w17569">https://doi.org/10.3386/w17569</a>
+</div>
+<div id="ref-amaddeo_who_2025" class="csl-entry" role="listitem">
+Amaddeo, E., Bergantino, A. S., &amp; Magazzino, C. (2025). Who pays for the <span>EU</span> <span>Emission</span> <span>Trading</span> <span>System</span>? <span>The</span> risk of shifting tax burden from firm to final consumer. <em>Energy Economics</em>, <em>143</em>. <a href="https://doi.org/10.1016/j.eneco.2025.108240">https://doi.org/10.1016/j.eneco.2025.108240</a>
+</div>
+<div id="ref-arcos-vargas_co2_2022" class="csl-entry" role="listitem">
+Arcos-Vargas, A., Núñez-Hernández, F., &amp; Ballesteros-Gallardo, J. A. (2022). <span>CO2</span> price effects on the electricity market and greenhouse gas emissions levels: An application to the <span>Spanish</span> market. <em>Clean Technologies and Environmental Policy</em>, <em>25</em>(3), 997–1014. <a href="https://doi.org/10.1007/s10098-022-02421-y">https://doi.org/10.1007/s10098-022-02421-y</a>
+</div>
+<div id="ref-new_york_state_energy_research_and_development_authority_relative_2010" class="csl-entry" role="listitem">
+Authority., N. Y. S. E. R. and D. (2010). <em>Relative <span>Effects</span> of <span>Various</span> <span>Factors</span> on <span>RGGI</span> <span>Electricity</span> <span>Sector</span> <span>CO2</span> <span>Emissions</span>: 2009 <span>Compared</span> to 2005.</em> Regional Greenhouse Gas Initiative. <a href="https://www.rggi.org/sites/default/files/Uploads/Design-Archive/2012-Review/2010-11-12/Retrospective_Analysis_Draft_White_Paper.pdf">https://www.rggi.org/sites/default/files/Uploads/Design-Archive/2012-Review/2010-11-12/Retrospective_Analysis_Draft_White_Paper.pdf</a>
+</div>
+<div id="ref-baussan_how_2014" class="csl-entry" role="listitem">
+Baussan, D. (2014). How <span>Leaving</span> <span>RGGI</span> <span>Leaves</span> <span>New</span> <span>Jersey</span> <span>Behind</span> [Center for {American} {Progress}]. In <em>Tackling Climate Change and Environmental Injustice</em>. <a href="https://www.americanprogress.org/article/how-leaving-rggi-leaves-new-jersey-behind/">https://www.americanprogress.org/article/how-leaving-rggi-leaves-new-jersey-behind/</a>
+</div>
+<div id="ref-bayer_european_2020" class="csl-entry" role="listitem">
+Bayer, P., &amp; Aklin, M. (2020). The <span>European</span> <span>Union</span> <span>Emissions</span> <span>Trading</span> <span>System</span> reduced <span>CO</span> 2 emissions despite low prices. <em>Proceedings of the National Academy of Sciences</em>, <em>117</em>(16), 8804–8812. <a href="https://doi.org/10.1073/pnas.1918128117">https://doi.org/10.1073/pnas.1918128117</a>
+</div>
+<div id="ref-ben-michael_augmented_2021" class="csl-entry" role="listitem">
+Ben-Michael, E., Feller, A., &amp; Rothstein, J. (2021). The <span>Augmented</span> <span>Synthetic</span> <span>Control</span> <span>Method</span>. <em>Journal of the American Statistical Association</em>, <em>116</em>(536), 1789–1803. <a href="https://doi.org/10.1080/01621459.2021.1929245">https://doi.org/10.1080/01621459.2021.1929245</a>
+</div>
+<div id="ref-best_carbon_2020" class="csl-entry" role="listitem">
+Best, R., Burke, P. J., &amp; Jotzo, F. (2020). Carbon <span>Pricing</span> <span>Efficacy</span>: <span>Cross</span>-<span>Country</span> <span>Evidence</span>. <em>Environmental and Resource Economics</em>, <em>77</em>(1), 69–94. <a href="https://doi.org/10.1007/s10640-020-00436-x">https://doi.org/10.1007/s10640-020-00436-x</a>
+</div>
+<div id="ref-california_air_resources_board_california_2026" class="csl-entry" role="listitem">
+Board, C. A. R. (2026). <em>California <span>Greenhouse</span> <span>Gas</span> <span>Emissions</span> from 2000 to 2024: <span>Trends</span> of <span>Emissions</span> and <span>Other</span> <span>Indicators</span></em>. California Air Resources Board. <a href="https://ww2.arb.ca.gov/sites/default/files/2026-09/nc-2000_2024_ghg_inventory_trends.pdf">https://ww2.arb.ca.gov/sites/default/files/2026-09/nc-2000_2024_ghg_inventory_trends.pdf</a>
+</div>
+<div id="ref-borusyak_revisiting_2024" class="csl-entry" role="listitem">
+Borusyak, K., Jaravel, X., &amp; Spiess, J. (2024). Revisiting <span>Event</span>-<span>Study</span> <span>Designs</span>: <span>Robust</span> and <span>Efficient</span> <span>Estimation</span>. <em>Review of Economic Studies</em>, <em>91</em>(6), 3253–3285. <a href="https://doi.org/10.1093/restud/rdae007">https://doi.org/10.1093/restud/rdae007</a>
+</div>
+<div id="ref-cao_when_2021" class="csl-entry" role="listitem">
+Cao, J., Ho, M. S., Ma, R., &amp; Teng, F. (2021). When carbon emission trading meets a regulated industry: <span>Evidence</span> from the electricity sector of <span>China</span>. <em>Journal of Public Economics</em>, <em>200</em>. <a href="https://doi.org/10.1016/j.jpubeco.2021.104470">https://doi.org/10.1016/j.jpubeco.2021.104470</a>
+</div>
+<div id="ref-center_for_climate_and_energy_solutions_state_2012" class="csl-entry" role="listitem">
+Climate and Energy Solutions, C. for. (2012). State <span>Climate</span> <span>Policy</span> <span>Maps</span>. In <em>Center for Climate and Energy Solutions</em>. <a href="https://doi.org/10.4135/9781452218564.n116">https://doi.org/10.4135/9781452218564.n116</a>
+</div>
+<div id="ref-european_commission_2040_2026" class="csl-entry" role="listitem">
+Commission, E. (2026a). 2040 climate target. In <em>Climate Action</em>. <a href="https://climate.ec.europa.eu/areas-action/climate-strategies-targets/2040-climate-target_en">https://climate.ec.europa.eu/areas-action/climate-strategies-targets/2040-climate-target_en</a>
+</div>
+<div id="ref-european_commission_about_2026" class="csl-entry" role="listitem">
+Commission, E. (2026b). About the <span>EU</span> <span>ETS</span>. In <em>Climate Action</em>. <a href="https://climate.ec.europa.eu/areas-action/carbon-markets/about-eu-ets_en">https://climate.ec.europa.eu/areas-action/carbon-markets/about-eu-ets_en</a>
+</div>
+<div id="ref-crowley_offshore_2025" class="csl-entry" role="listitem">
+Crowley, S. (2025). Offshore wind energy in <span>New</span> <span>Jersey</span>: <span>On</span> pause or dead in the water? In <em>NJ Spotlight News</em>. <a href="https://www.njspotlightnews.org/2025/05/questioning-if-nj-offshore-wind-energy-development-dead-in-water/">https://www.njspotlightnews.org/2025/05/questioning-if-nj-offshore-wind-energy-development-dead-in-water/</a>
+</div>
+<div id="ref-pjm_resource_adequacy_planning_department_pjm_2025" class="csl-entry" role="listitem">
+Department, P. R. A. P. (2025). <em><span>PJM</span> <span>Long</span>-<span>Term</span> <span>Load</span> <span>Forecast</span> <span>Report</span></em>. PJM. <a href="https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2025-load-report.pdf">https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2025-load-report.pdf</a>
+</div>
+<div id="ref-di_foggia_eu_2026" class="csl-entry" role="listitem">
+Di Foggia, G., Beccarello, M., &amp; Jammeh, B. (2026). <span>EU</span> <span>ETS</span> <span>Price</span> <span>Signals</span> in the <span>Power</span> <span>Sector</span>: <span>Evidence</span> on <span>Decarbonisation</span> and <span>Policy</span> <span>Overlap</span>. <em>Energies</em>, <em>19</em>(18). <a href="https://doi.org/10.3390/en19184333">https://doi.org/10.3390/en19184333</a>
+</div>
+<div id="ref-digiangi_energy-related_2025" class="csl-entry" role="listitem">
+DiGiangi, D. (2025). Energy-related <span>US</span> <span>CO2</span> emissions down 20% since 2005: <span>EIA</span>. In <em>UtilityDrive</em>. <a href="https://www.utilitydive.com/news/energy-co2-carbon-emissions-falling-states-natural-gas-renewables/760374/">https://www.utilitydive.com/news/energy-co2-carbon-emissions-falling-states-natural-gas-renewables/760374/</a>
+</div>
+<div id="ref-domeshek_critique_2026" class="csl-entry" role="listitem">
+Domeshek, M., &amp; Stein, E. B. (2026). <em>Critique of a <span>RGGI</span> <span>Alternative</span> for <span>New</span> <span>Jersey</span>: <span>A</span> <span>Fixed</span> $7 <span>Fee</span> <span>Could</span> <span>Create</span> <span>Significant</span> <span>Consequences</span></em>. Institute for Policy Integrity. <a href="https://policyintegrity.org/files/publications/Critique_of_a_RGGI_Alternative_for_New_Jersey_Issue_Brief_2026.10.13.pdf">https://policyintegrity.org/files/publications/Critique_of_a_RGGI_Alternative_for_New_Jersey_Issue_Brief_2026.10.13.pdf</a>
+</div>
+<div id="ref-eurostat_energy_2026" class="csl-entry" role="listitem">
+Eurostat. (2026). Energy in <span>Europe</span>: Imports dependency. In <em>Eurostat</em>. <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/wdn-20260318-1">https://ec.europa.eu/eurostat/web/products-eurostat-news/w/wdn-20260318-1</a>
+</div>
+<div id="ref-febrizio_rggi_2015" class="csl-entry" role="listitem">
+Febrizio, M. (2015). <span>RGGI</span>: <span>A</span> <span>Faulty</span> <span>Model</span> for <span>“<span>Successful</span>”</span> <span>Cap</span>-and-<span>Trade</span>. In <em>Institute for Energy Research</em>. <a href="https://www.instituteforenergyresearch.org/regulation/rggi-a-faulty-model-for-successful-cap-and-trade/">https://www.instituteforenergyresearch.org/regulation/rggi-a-faulty-model-for-successful-cap-and-trade/</a>
+</div>
+<div id="ref-fell_leakage_2018" class="csl-entry" role="listitem">
+Fell, H., &amp; Maniloff, P. (2018). Leakage in regional environmental policy: <span>The</span> case of the regional greenhouse gas initiative. <em>Journal of Environmental Economics and Management</em>, <em>87</em>, 1–23. <a href="https://doi.org/10.1016/j.jeem.2017.10.007">https://doi.org/10.1016/j.jeem.2017.10.007</a>
+</div>
+<div id="ref-frazin_electricity_2025" class="csl-entry" role="listitem">
+Frazin, R. (2025). Electricity prices surge to the forefront of <span>NJ</span> governor’s race. <em>The Hill</em>. <a href="https://thehill.com/policy/energy-environment/5557619-electricity-prices-power-bills-new-jersey-governor-race-2026-midterms/">https://thehill.com/policy/energy-environment/5557619-electricity-prices-power-bills-new-jersey-governor-race-2026-midterms/</a>
+</div>
+<div id="ref-gao_evaluation_2020" class="csl-entry" role="listitem">
+Gao, Y., Li, M., Xue, J., &amp; Liu, Y. (2020). Evaluation of effectiveness of <span>China</span>’s carbon emissions trading scheme in carbon mitigation. <em>Energy Economics</em>, <em>90</em>. <a href="https://doi.org/10.1016/j.eneco.2020.104872">https://doi.org/10.1016/j.eneco.2020.104872</a>
+</div>
+<div id="ref-new_jersey_office_of_the_governor_executive_nodate" class="csl-entry" role="listitem">
+Governor, N. J. O. of the. (n.d.). <em>Executive <span>Order</span> <span>No</span>. 7</em>. <a href="https://www.nj.gov/infobank/eo/056murphy/pdf/EO-7.pdf">https://www.nj.gov/infobank/eo/056murphy/pdf/EO-7.pdf</a>
+</div>
+<div id="ref-guo_cost_2021" class="csl-entry" role="listitem">
+Guo, B., &amp; Castagneto Gissey, G. (2021). Cost pass-through in the <span>British</span> wholesale electricity market. <em>Energy Economics</em>, <em>102</em>, 105497. <a href="https://doi.org/10.1016/j.eneco.2021.105497">https://doi.org/10.1016/j.eneco.2021.105497</a>
+</div>
+<div id="ref-huang_carbon_2019" class="csl-entry" role="listitem">
+Huang, L., &amp; Zhou, Y. (2019). Carbon <span>Prices</span> and <span>Fuel</span> <span>Switching</span>: <span>A</span> <span>Quasi</span>-experiment in <span>Electricity</span> <span>Markets</span>. <em>Environmental and Resource Economics</em>, <em>74</em>(1), 53–98. <a href="https://doi.org/10.1007/s10640-018-00309-4">https://doi.org/10.1007/s10640-018-00309-4</a>
+</div>
+<div id="ref-regional_greenhouse_gas_initiative_regional_nodate" class="csl-entry" role="listitem">
+Initiative, R. G. G. (n.d.). Regional <span>Greenhouse</span> <span>Gas</span> <span>Initiative</span>: An initiative of <span>Eastern</span> <span>States</span> of the <span>US</span>. In <em>Regional Greenhouse Gas Initiative</em>. <a href="https://www.rggi.org/">https://www.rggi.org/</a>
+</div>
+<div id="ref-regional_greenhouse_gas_initiative_investment_2026" class="csl-entry" role="listitem">
+Initiative, R. G. G. (2026). <em>The <span>Investment</span> of <span>RGGI</span> <span>Proceeds</span> in 2024</em>. Regional Greenhouse Gas Initiative. <a href="https://www.rggi.org/sites/default/files/Uploads/Proceeds/RGGI_Proceeds_Report_2024.pdf">https://www.rggi.org/sites/default/files/Uploads/Proceeds/RGGI_Proceeds_Report_2024.pdf</a>
+</div>
+<div id="ref-joseph_part_2023" class="csl-entry" role="listitem">
+Joseph, K. (2023). Part 1: <span>Wholesale</span> <span>Electricity</span> <span>Markets</span>: <span>Is</span> <span>It</span> the <span>LMP</span>, or the <span>LMP</span> <span>Alone</span>? In <em>Kleiman Center for Energy Policy</em>. <a href="https://kleinmanenergy.upenn.edu/commentary/blog/part-1-wholesale-electricity-markets-is-it-the-lmp-or-the-lmp-alone/">https://kleinmanenergy.upenn.edu/commentary/blog/part-1-wholesale-electricity-markets-is-it-the-lmp-or-the-lmp-alone/</a>
+</div>
+<div id="ref-kuik_energy_2022" class="csl-entry" role="listitem">
+Kuik, F., Adolfson, J. F., Lis, E. M., &amp; Meyler, A. (2022). <em>Energy price developments in and out of the <span>COVID</span>-19 pandemic – from commodity prices to consumer prices</em> (No. 4). European Central Bank. <a href="https://www.ecb.europa.eu/press/economic-bulletin/articles/2022/html/ecb.ebart202204_01~7b32d31b29.en.html">https://www.ecb.europa.eu/press/economic-bulletin/articles/2022/html/ecb.ebart202204_01~7b32d31b29.en.html</a>
+</div>
+<div id="ref-lee_internal_2025" class="csl-entry" role="listitem">
+Lee, J., &amp; Yu, J. (2025). Internal carbon leakage: <span>Inclusion</span> threshold effect in the <span>Regional</span> <span>Greenhouse</span> <span>Gas</span> <span>Initiative</span> (<span>RGGI</span>). <em>Journal of Cleaner Production</em>, <em>525</em>, 146437. <a href="https://doi.org/10.1016/j.jclepro.2025.146437">https://doi.org/10.1016/j.jclepro.2025.146437</a>
+</div>
+<div id="ref-lee_evidence_2018" class="csl-entry" role="listitem">
+Lee, K., &amp; Melstrom, R. T. (2018). Evidence of increased electricity influx following the regional greenhouse gas initiative. <em>Energy Economics</em>, <em>76</em>, 127–135. <a href="https://doi.org/10.1016/j.eneco.2018.10.003">https://doi.org/10.1016/j.eneco.2018.10.003</a>
+</div>
+<div id="ref-lessmann_effect_2024" class="csl-entry" role="listitem">
+Lessmann, C., &amp; Kramer, N. (2024). The effect of cap-and-trade on sectoral emissions: <span>Evidence</span> from <span>California</span>. <em>Energy Policy</em>, <em>188</em>. <a href="https://doi.org/10.1016/j.enpol.2024.114066">https://doi.org/10.1016/j.enpol.2024.114066</a>
+</div>
+<div id="ref-liu_price_2026" class="csl-entry" role="listitem">
+Liu, X. (2026). Price dynamics in <span>China</span>’s national carbon market and their interactions with <span>Shanxi</span> electricity spot market and northern energy hubs. <em>Energy and Climate Management</em>, <em>2</em>(3). <a href="https://doi.org/10.26599/ecm.2026.9400042">https://doi.org/10.26599/ecm.2026.9400042</a>
+</div>
+<div id="ref-maskedreference" class="csl-entry" role="listitem">
+Masked Author. (n.d.). <em>Masked Title</em>.
+</div>
+<div id="ref-mason_whats_2025" class="csl-entry" role="listitem">
+Mason, K., &amp; Freudenberg, R. (2025). What’s <span>Happening</span> with <span>Electricity</span> <span>Rates</span> in <span>New</span> <span>Jersey</span>? In <em>Regional Plan Association</em>. <a href="https://rpa.org/news/lab/whats-happening-with-electricity-rates-in-new-jersey">https://rpa.org/news/lab/whats-happening-with-electricity-rates-in-new-jersey</a>
+</div>
+<div id="ref-murray_why_2015" class="csl-entry" role="listitem">
+Murray, B. C., &amp; Maniloff, P. T. (2015). Why have greenhouse emissions in <span>RGGI</span> states declined? <span>An</span> econometric attribution to economic, energy market, and policy factors. <em>Energy Economics</em>, <em>51</em>, 581–589. <a href="https://doi.org/10.1016/j.eneco.2015.07.013">https://doi.org/10.1016/j.eneco.2015.07.013</a>
+</div>
+<div id="ref-naden_quantitative_2026" class="csl-entry" role="listitem">
+Naden, E., Rudkevish, A., &amp; Tabors, R. (2026). <em>Quantitative <span>Evaluation</span> of a <span>RGGI</span> <span>Fixed</span> <span>Price</span> <span>Proposal</span> for <span>New</span> <span>Jersey</span></em>. Tabors Caramanis Rudkevich.
+</div>
+<div id="ref-narassimhan_carbon_2018" class="csl-entry" role="listitem">
+Narassimhan, E., Gallagher, K. S., Koester, S., &amp; Alejo, J. R. (2018). Carbon pricing in practice: A review of existing emissions trading systems. <em>Climate Policy</em>, <em>18</em>(8), 967–991. <a href="https://doi.org/10.1080/14693062.2018.1467827">https://doi.org/10.1080/14693062.2018.1467827</a>
+</div>
+<div id="ref-day-ahead_and_real-time_market_operations_pjm_2022" class="csl-entry" role="listitem">
+Operations, D.-A. and R.-T. M. (2022). <em><span>PJM</span> <span>Manual</span> 11: <span>Energy</span> &amp; <span>Ancillary</span> <span>Services</span> <span>Market</span> <span>Operations</span></em> (No. 120). PJM. <a href="https://www.pjm.com/-/media/DotCom/documents/manuals/archive/m11/m11v120-energy-and-ancillary-services-market-operations-05-25-2022.pdf">https://www.pjm.com/-/media/DotCom/documents/manuals/archive/m11/m11v120-energy-and-ancillary-services-market-operations-05-25-2022.pdf</a>
+</div>
+<div id="ref-international_carbon_action_partnership_china_nodate" class="csl-entry" role="listitem">
+Partnership, I. C. A. (n.d.). China <span>National</span> <span>ETS</span>. In <em>International Carbon Action Partnership</em>. <a href="https://icapcarbonaction.com/en/ets/china-national-ets">https://icapcarbonaction.com/en/ets/china-national-ets</a>
+</div>
+<div id="ref-peretz_carbon_2009" class="csl-entry" role="listitem">
+Peretz, N. (2009). Carbon <span>Leakage</span> <span>Under</span> the <span>European</span> <span>Union</span> <span>Emissions</span> <span>Trading</span> <span>Scheme</span>: <span>Is</span> <span>It</span> a <span>Major</span> <span>Policy</span> <span>Concern</span>? <em>Tulane Environmental Law Journal</em>, <em>23</em>(1). https://doi.org/<a href="https://doi.org/10.37381/2vfchf14">https://doi.org/10.37381/2vfchf14</a>
+</div>
+<div id="ref-piris-cabezas_estimating_2023" class="csl-entry" role="listitem">
+Piris-Cabezas, P., Lubowski, R. N., &amp; Leslie, G. (2023). Estimating the potential of international carbon markets to increase global climate ambition. <em>World Development</em>, <em>167</em>. <a href="https://doi.org/10.1016/j.worlddev.2023.106257">https://doi.org/10.1016/j.worlddev.2023.106257</a>
+</div>
+<div id="ref-pjm_opportunity_2018" class="csl-entry" role="listitem">
+PJM. (2018). <em>Opportunity <span>Statement</span>: <span>Carbon</span> <span>Pricing</span> in the <span>PJM</span> <span>Energy</span> <span>Market</span></em>. PJM. <a href="https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/20190425/20190425-item-04-carbon-pricing-problem-statement.ashx">https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/20190425/20190425-item-04-carbon-pricing-problem-statement.ashx</a>
+</div>
+<div id="ref-pjm_lmp_2025" class="csl-entry" role="listitem">
+PJM. (2025). <em><span>LMP</span> <span>Supports</span> <span>Competitive</span> <span>Wholesale</span> <span>Power</span> <span>Markets</span></em>. PJM. <a href="https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/lmp-supports-competitive-wholesale-power-markets.ashx">https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/lmp-supports-competitive-wholesale-power-markets.ashx</a>
+</div>
+<div id="ref-qin_effectiveness_2025" class="csl-entry" role="listitem">
+Qin, Z., Ruan, J., Yu, H., Li, J., Lyu, C., Cai, B., Wang, S., &amp; Tang, L. (2025). The effectiveness of <span>China</span>’s national emissions trading scheme in mitigating firm emissions. <em>Energy Economics</em>, <em>150</em>. <a href="https://doi.org/10.1016/j.eneco.2025.108829">https://doi.org/10.1016/j.eneco.2025.108829</a>
+</div>
+<div id="ref-rabe_durability_2015" class="csl-entry" role="listitem">
+Rabe, B. G. (2015). The <span>Durability</span> of <span>Carbon</span> <span>Cap</span>‐and‐<span>Trade</span> <span>Policy</span>. <em>Governance</em>, <em>29</em>(1), 103–119. <a href="https://doi.org/10.1111/gove.12151">https://doi.org/10.1111/gove.12151</a>
+</div>
+<div id="ref-rand_queued_2024" class="csl-entry" role="listitem">
+Rand, J., Manderlink, N., Gorman, W., Wiser, R., Seel, J., Kemp, J., Jeong, S., &amp; Kahrl, F. (2024). <em>Queued <span>Up</span>: 2024 <span>Edition</span>, <span>Characteristics</span> of <span>Power</span> <span>Plants</span> <span>Seeking</span> <span>Transmission</span> <span>Interconnection</span> <span>As</span> of the <span>End</span> of 2023 [<span>Slides</span>]</em>. Lawrence Berkeley National Laboratory. <a href="https://doi.org/10.2172/2335720">https://doi.org/10.2172/2335720</a>
+</div>
+<div id="ref-sato_allocation_2022" class="csl-entry" role="listitem">
+Sato, M., Rafaty, R., Calel, R., &amp; Grubb, M. (2022). Allocation, allocation, allocation! <span>The</span> political economy of the development of the <span>European</span> <span>Union</span> <span>Emissions</span> <span>Trading</span> <span>System</span>. <em>WIREs Climate Change</em>, <em>13</em>(5). <a href="https://doi.org/10.1002/wcc.796">https://doi.org/10.1002/wcc.796</a>
+</div>
+<div id="ref-schmalensee_lessons_2015" class="csl-entry" role="listitem">
+Schmalensee, R., &amp; Stavins, R. (2015). Lessons <span>Learned</span> from <span>Three</span> <span>Decades</span> of <span>Experience</span> with <span>Cap</span>-and-<span>Trade</span>. <em>Review of Environmental Economics and Policy</em>. <a href="https://doi.org/10.3386/w21742">https://doi.org/10.3386/w21742</a>
+</div>
+<div id="ref-song_insights_2025" class="csl-entry" role="listitem">
+Song, Z., &amp; Hochman, G. (2025). Insights into <span>Competition</span> in the <span>Electricity</span> <span>Market</span>: <span>Evidence</span> from the <span>RGGI</span>. <em>Energies</em>, <em>18</em>(21). <a href="https://doi.org/10.3390/en18215648">https://doi.org/10.3390/en18215648</a>
+</div>
+<div id="ref-sousa_energy_2015" class="csl-entry" role="listitem">
+Sousa, R., &amp; Aguiar-Conraria, L. (2015). Energy and carbon prices: A comparison of interactions in the <span>European</span> <span>Union</span> <span>Emissions</span> <span>Trading</span> <span>Scheme</span> and the <span>Western</span> <span>Climate</span> <span>Initiative</span> market. <em>Carbon Management</em>, <em>6</em>(3-4), 129–140. <a href="https://doi.org/10.1080/17583004.2015.1097007">https://doi.org/10.1080/17583004.2015.1097007</a>
+</div>
+<div id="ref-united_nations_environment_programme_emissions_2025" class="csl-entry" role="listitem">
+United Nations Environment Programme. (2025). <em>Emissions <span>Gap</span> <span>Report</span> 2025: <span>Off</span> <span>Target</span> - <span>Continued</span> <span>Collective</span> inaction puts <span>Global</span> <span>Temperature</span> <span>Goal</span> at <span>Risk</span></em>. United Nations Environment Programme. <a href="https://doi.org/10.59117/20.500.11822/48854">https://doi.org/10.59117/20.500.11822/48854</a>
+</div>
+<div id="ref-center_for_urban_policy_research_importance_nodate" class="csl-entry" role="listitem">
+Urban Policy Research, C. for. (n.d.). The <span>Importance</span> of <span>New</span> <span>Jersey</span> <span>Rejoining</span> the <span>Regional</span> <span>Greenhouse</span> <span>Gas</span> <span>Initiative</span> (<span>RGGI</span>). In <em>Center for Urban Policy Research</em>. <a href="https://cupr.rutgers.edu/the-importance-of-new-jersey-rejoining-the-regional-greenhouse-gas-initiative-rggi/">https://cupr.rutgers.edu/the-importance-of-new-jersey-rejoining-the-regional-greenhouse-gas-initiative-rggi/</a>
+</div>
+<div id="ref-viskovic_implications_2017" class="csl-entry" role="listitem">
+Višković, V., Chen, Y., &amp; Siddiqui, A. S. (2017). Implications of the <span>EU</span> <span>Emissions</span> <span>Trading</span> <span>System</span> for the <span>South</span>-<span>East</span> <span>Europe</span> <span>Regional</span> <span>Electricity</span> <span>Market</span>. <em>Energy Economics</em>, <em>65</em>, 251–261. <a href="https://doi.org/10.1016/j.eneco.2017.04.033">https://doi.org/10.1016/j.eneco.2017.04.033</a>
+</div>
+<div id="ref-wang_effectiveness_2023" class="csl-entry" role="listitem">
+Wang, H., Feng, T., &amp; Zhong, C. (2023). Effectiveness of <span>CO2</span> cost pass-through to electricity prices under <span>“electricity-carbon”</span> market coupling in <span>China</span>. <em>Energy</em>, <em>266</em>, 126387. <a href="https://doi.org/10.1016/j.energy.2022.126387">https://doi.org/10.1016/j.energy.2022.126387</a>
+</div>
+<div id="ref-wang_tradeflows_2024" class="csl-entry" role="listitem">
+Wang, M., &amp; Kuusi, T. (2024). Tradeflows, carbon leakage, and the <span>EU</span> <span>Emissions</span> <span>Trading</span> <span>System</span>. <em>Energy Economics</em>, <em>134</em>. https://doi.org/<a href="https://doi.org/10.1016/j.eneco.2024.107556">https://doi.org/10.1016/j.eneco.2024.107556</a>
+</div>
+<div id="ref-wrake_what_2012" class="csl-entry" role="listitem">
+Wråke, M., Burtraw, D., Löfgren, Å., &amp; Zetterberg, L. (2012). What <span>Have</span> <span>We</span> <span>Learnt</span> from the <span>European</span> <span>Union</span>’s <span>Emissions</span> <span>Trading</span> <span>System</span>? <em>Ambio.</em>, <em>41</em>(1). <a href="https://doi.org/10.1007/s13280-011-0237-2">https://doi.org/10.1007/s13280-011-0237-2</a>
+</div>
+<div id="ref-zellner_efficient_1962" class="csl-entry" role="listitem">
+Zellner, A. (1962). An <span>Efficient</span> <span>Method</span> of <span>Estimating</span> <span>Seemingly</span> <span>Unrelated</span> <span>Regressions</span> and <span>Tests</span> for <span>Aggregation</span> <span>Bias</span>. <em>Journal of the American Statistical Association</em>, <em>57</em>(298), 348–368. <a href="https://doi.org/10.1080/01621459.1962.10480664">https://doi.org/10.1080/01621459.1962.10480664</a>
+</div>
+<div id="ref-zhou_how_2021" class="csl-entry" role="listitem">
+Zhou, Y., &amp; Huang, L. (2021). How regional policies reduce carbon emissions in electricity markets: <span>Fuel</span> switching or emission leakage. <em>Energy Economics</em>, <em>97</em>. <a href="https://doi.org/10.1016/j.eneco.2021.105209">https://doi.org/10.1016/j.eneco.2021.105209</a>
+</div>
+</div>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
